@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Calculate German eBay selling fees, VAT, advertising, profit, ROI and break-even prices with Best Commerce Tools.">
+<title>eBay Germany Profit Calculator | Best Commerce</title>
+<style>
+:root{--navy:#0a2540;--navy2:#173b5b;--gold:#c7a45b;--bg:#f3f6f9;--white:#fff;--ink:#15283a;--muted:#637487;--border:#dae3eb;--green:#087b5b;--red:#ba3850;--shadow:0 6px 24px #0a254009}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:var(--navy2);text-underline-offset:3px}header{background:var(--navy);color:#fff}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 0}.brand{font-size:16px;font-weight:800;letter-spacing:1.8px;color:white;text-decoration:none}.brand span{color:var(--gold)}.headerlink{color:#dce8f4;font-size:13px;text-decoration:none}.wrap{max-width:1160px;width:calc(100% - 40px);margin:0 auto}main{padding:29px 0 35px}h1{font-size:clamp(27px,4.4vw,39px);line-height:1.13;letter-spacing:-1.3px;margin:0 0 8px;color:var(--navy)}h2{font-size:18px;letter-spacing:-.3px;margin:0 0 14px}h3{margin:0 0 9px;font-size:15px}p{margin:0}.sub{color:var(--muted)}.title-row{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:25px}.market{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--navy);background:#e7eef5;border:1px solid #d8e2ed;padding:7px 12px;border-radius:7px}.market span{font-size:19px}.layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:22px;align-items:start}.card{background:#fff;border:1px solid var(--border);border-radius:15px;box-shadow:var(--shadow);padding:22px}.section{padding:19px 0;border-top:1px solid var(--border)}.section:first-of-type{border-top:0;padding-top:0}.section:last-child{padding-bottom:0}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 13px}.span2{grid-column:1/-1}label{display:block;font-size:13px;font-weight:650;color:#35495c;margin-bottom:5px}.inputwrap{display:flex;align-items:center;border:1px solid #c9d5e0;border-radius:8px;min-height:43px;background:#fff;overflow:hidden}.inputwrap:focus-within,select:focus{outline:2px solid #b0cbe1;outline-offset:1px;border-color:#507495}.inputwrap span{color:var(--muted);padding:0 11px;font-weight:600;font-size:14px}.inputwrap input{width:100%;min-width:0;border:0;outline:0;padding:10px 9px;font:inherit;font-variant-numeric:tabular-nums;background:transparent;color:var(--ink)}.inputwrap.invalid{border:2px solid var(--red)}select{width:100%;height:43px;border:1px solid #c9d5e0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;padding:8px 10px}.hint{font-size:12px;color:var(--muted);line-height:1.45;margin-top:5px}.rule{background:#eef4f9;border-radius:7px;padding:10px 12px;margin-top:10px;font-size:13px;color:var(--navy2)}.check{display:flex;align-items:center;gap:8px;font-weight:500;font-size:13px;margin-top:10px}.check input{accent-color:var(--navy);width:16px;height:16px}.btnrow{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:17px}button{font:inherit;font-weight:650;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #bfccd9;color:var(--navy);background:#fff}button:hover{background:#edf3f8}button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}button.primary:hover{background:var(--navy2)}button:focus-visible,a:focus-visible{outline:3px solid #bf9c55;outline-offset:2px}.results{position:sticky;top:18px;display:grid;gap:15px}.summary{background:var(--navy);color:white;padding:23px;border-radius:15px;box-shadow:var(--shadow)}.summary p{color:#c4d4e3;font-size:13px}.profit{font-size:clamp(37px,5vw,50px);line-height:1.15;letter-spacing:-1.4px;font-weight:800;font-variant-numeric:tabular-nums;margin:7px 0 16px;color:#b8ebd5}.profit.loss{color:#ffbcc9}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid #ffffff26;padding-top:14px}.metrics small{display:block;color:#bfccda;font-size:12px;margin-bottom:4px}.metrics strong{display:block;font-size:20px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.breakdown .line{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #eaf0f4;padding:9px 0;font-size:14px}.breakdown .line span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}.line.total{border-bottom:0;border-top:1px solid var(--border);font-weight:750;margin-top:6px;padding-top:12px}.line.tax{color:var(--muted);font-size:13px}.bar{height:12px;display:flex;overflow:hidden;border-radius:5px;background:#e3eaf0;margin:15px 0 10px}.bar div{width:0;transition:width .18s}.bar-cost{background:#9badbf}.bar-fee{background:#50779f}.bar-profit{background:#279875}.bar-loss{background:#cf6374}.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.targets{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{border:1px solid var(--border);padding:13px;border-radius:10px;background:#f9fbfd;min-width:0}.tile small{font-size:12px;color:var(--muted);display:block}.tile strong{font-size:23px;color:var(--navy);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.tile .mini{font-size:11px;color:var(--muted);margin-top:3px}.result-note{font-size:12px;color:var(--muted);margin-top:9px}.alert{display:none;background:#fff1e4;border:1px solid #eec7a1;color:#7a3d12;font-size:13px;padding:10px 12px;border-radius:8px;margin-top:10px}.alert.visible{display:block}details{margin-top:18px}summary{cursor:pointer;font-weight:650;color:var(--navy);font-size:14px}details p,details ul{font-size:13px;color:var(--muted);margin-top:10px}details ul{padding-left:19px}.fineprint{margin-top:18px;font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--border);padding:17px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}[hidden]{display:none!important}
+@media(max-width:840px){.layout{grid-template-columns:1fr}.results{position:static}.wrap{width:calc(100% - 28px)}.title-row{align-items:flex-start;flex-direction:column;gap:12px}.card,.summary{padding:18px}}@media(max-width:400px){.fields{grid-template-columns:1fr}.span2{grid-column:auto}.metrics strong{font-size:17px}.targets{grid-template-columns:1fr}.headerlink{font-size:11px}.brand{font-size:13px}}
+@media print{body{background:white}.wrap{width:100%;max-width:none}.layout{grid-template-columns:1fr 1fr;gap:12px}.results{position:static}.card,.summary{box-shadow:none;break-inside:avoid}.btnrow,.headerlink{display:none}.summary{background:#fff;color:#14283d;border:1px solid #cad7e0}.summary p,.metrics small{color:#52697c}.profit,.profit.loss{color:#14283d}header{background:white;color:#14283d}.brand{color:#14283d}.brand span{color:#927333}}
+.wide-hint{grid-column:1/-1}.result-note strong{color:var(--ink)}.section .hint a{font-size:inherit}</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://bestcommerce.pro/#tools"><span>BEST</span> COMMERCE</a><a class="headerlink" href="https://bestcommerce.pro/#tools">All seller tools ↗</a></div></header>
+<main class="wrap">
+<div class="title-row"><div><h1>eBay Germany profit calculator</h1><p class="sub">Estimate your selling fees, VAT, net profit and required selling price.</p></div><div class="market"><span>🇩🇪</span> Germany · EUR</div></div>
+<div class="layout">
+<form id="calculator" class="card" novalidate>
+<div class="section"><h2>Marketplace settings</h2>
+<div class="fields">
+<div><label for="seller">Seller type</label><select id="seller"><option value="business">Business seller</option><option value="eea">Private seller · EEA resident</option><option value="nonEEA">Private seller · outside EEA</option></select></div>
+<div id="categoryField"><label for="category">Product category</label><select id="category"></select></div>
+<div id="conditionField" class="span2" hidden><label for="condition">Item condition</label><select id="condition"><option value="standard">New / standard rate</option><option value="used">Qualifying used, refurbished or new-other</option></select><div class="hint">Only use the reduced rate for the specific eBay item conditions listed in the official schedule.</div></div>
+<div id="storeField"><label for="store">eBay Shop subscription</label><select id="store"></select></div>
+<div id="monthlyField"><label for="monthly">Estimated sales per month</label><div class="inputwrap"><input id="monthly" type="number" min="1" max="1000000" step="1" value="100" required></div><div class="hint">Used to allocate the monthly Shop fee.</div></div>
+<div class="span2 rule" id="rateSummary"></div>
+<div class="span2 hint" id="shopSummary"></div><div class="span2 hint" id="sellerNotice"></div>
+</div>
+<div id="customFields" class="fields" hidden style="margin-top:12px">
+<div><label for="customRate">Custom final value fee rate</label><div class="inputwrap"><input id="customRate" type="number" min="0" max="100" step=".01" value="14"><span>%</span></div></div>
+<div><label for="customThreshold">Tier threshold (optional)</label><div class="inputwrap"><span>€</span><input id="customThreshold" type="number" min="0" max="1000000" step=".01" placeholder="Flat rate"></div></div><div><label for="customOver">Rate above threshold</label><div class="inputwrap"><input id="customOver" type="number" min="0" max="100" step=".01" value="3"><span>%</span></div></div><div><label for="customOrder">Custom per-order fee</label><div class="inputwrap"><span>€</span><input id="customOrder" type="number" min="0" max="1000000" step=".01" value=".45"></div></div></div>
+
+</div>
+<div class="section"><h2>Sale details</h2>
+<div class="fields">
+<div><label for="price">Item selling price</label><div class="inputwrap"><span>€</span><input id="price" type="number" min="0" max="1000000" step=".01" value="100" required></div><div class="hint" id="priceHint">Enter the buyer-facing item price, including VAT if applicable.</div></div>
+<div><label for="shipping">Postage paid by buyer</label><div class="inputwrap"><span>€</span><input id="shipping" type="number" min="0" max="1000000" step=".01" value="10"></div></div>
+<div class="span2" id="vatModeField"><label for="vatMode">VAT on the sale</label><select id="vatMode"><option value="none">No VAT deduction from sale</option><option value="seller" selected>VAT included in price · seller remits</option><option value="ebayIncluded">VAT included in price · eBay remits</option><option value="ebayAdded">VAT added at checkout · eBay remits</option></select><div class="hint">Choose the treatment on your actual order; don't deduct VAT twice.</div></div>
+<div id="saleVatField"><label for="saleVat">Sale VAT rate</label><div class="inputwrap"><input id="saleVat" type="number" min="0" max="100" step=".01" value="19"><span>%</span></div></div>
+</div></div>
+<div class="section"><h2>Product &amp; fulfilment costs</h2>
+<div class="fields">
+<div><label for="cost">Product cost (COGS)</label><div class="inputwrap"><span>€</span><input id="cost" type="number" min="0" max="1000000" step=".01" value="40"></div></div>
+<div><label for="delivery">Actual postage cost</label><div class="inputwrap"><span>€</span><input id="delivery" type="number" min="0" max="1000000" step=".01" value="12"></div></div>
+<div><label for="packaging">Packaging &amp; handling</label><div class="inputwrap"><span>€</span><input id="packaging" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div><label for="insertion">Listing / upgrade costs per sale</label><div class="inputwrap"><span>€</span><input id="insertion" type="number" min="0" max="1000000" step=".01" value=".35"></div><div class="hint" id="listingHint">Enter before VAT, including any unsold-listing cost allocation.</div></div>
+<div><label for="other">Other costs per sale</label><div class="inputwrap"><span>€</span><input id="other" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div class="hint">Enter operating costs net of recoverable VAT, or gross if you cannot reclaim it.</div>
+</div></div>
+<div class="section"><h2>Advertising &amp; adjustments</h2>
+<div class="fields">
+<div><label for="adRate">Promoted Listings · General (Basis)</label><div class="inputwrap"><input id="adRate" type="number" min="0" max="100" step=".01" value="5"><span>%</span></div><div class="hint" id="adHint">Enter 0 for a sale without an ad fee.</div></div>
+<div><label for="ppc">Priority (Premium) / other ads</label><div class="inputwrap"><span>€</span><input id="ppc" type="number" min="0" max="1000000" step=".01" value="0"></div><div class="hint">Average cost per sale, before fee VAT.</div></div>
+<div><label for="destination">International fee / registration</label><select id="destination"></select></div>
+<div id="intCustomField" hidden><label for="intCustom">Custom international fee rate</label><div class="inputwrap"><input id="intCustom" type="number" min="0" max="100" step=".01" value="0"><span>%</span></div></div><div id="extraField"><label for="extraRate">Other percentage fee</label><div class="inputwrap"><input id="extraRate" type="number" min="0" max="100" step=".01" value="0"><span>%</span></div><div class="hint">Add account-specific surcharge or allocated marketplace costs. Use Custom rate for a different FVF schedule.</div></div>
+<div id="discountField"><label for="discount">Discount on entire final value fee</label><div class="inputwrap"><input id="discount" type="number" min="0" max="100" step=".01" placeholder="Automatic"><span>%</span></div><div class="hint">Automatic 10% for Platinum Shop. Override only to match your account.</div></div>
+<div><label for="feeVat">VAT charged on eBay fees</label><div class="inputwrap"><input id="feeVat" type="number" min="0" max="100" step=".01" value="19"><span>%</span></div><div class="hint">German standard rate: 19%. Enter the actual rate charged on your eBay invoice.</div></div>
+<div><label for="recover">Recoverable share of fee VAT</label><div class="inputwrap"><input id="recover" type="number" min="0" max="100" step=".01" value="100"><span>%</span></div><div class="hint">0% if you cannot reclaim VAT; 100% if fully recoverable. The example assumes full recovery for business sellers.</div></div>
+</div></div>
+<div class="section"><h2>Profit target</h2><div class="fields">
+<div><label for="targetType">Target type</label><select id="targetType"><option value="profit">Profit in EUR</option><option value="margin">Margin (%)</option></select></div>
+<div><label id="targetLabel" for="target">Target profit</label><div class="inputwrap"><input id="target" type="number" min="0" max="1000000" step=".01" value="25"><span id="targetUnit">€</span></div></div>
+</div><div class="alert" id="error" role="alert"></div>
+<div class="btnrow"><button type="button" id="reset">Reset example</button><button type="button" id="copy" class="primary">Copy calculation</button><button type="button" id="print">Print / PDF</button><span class="hint" id="feedback" role="status"></span></div>
+</div>
+</form>
+<div class="results" aria-live="polite">
+<section class="summary"><p>Estimated net profit per sale</p><div id="profit" class="profit">—</div>
+<div class="metrics"><div><small>Profit margin</small><strong id="margin">—</strong></div><div><small>ROI on COGS</small><strong id="roi">—</strong></div><div><small>Economic selling fees</small><strong id="fees">—</strong></div></div></section>
+<section class="card breakdown"><h2>Sale breakdown</h2>
+<div class="line"><span>Buyer total (incl. applicable VAT)</span><span id="gross">—</span></div>
+
+<div class="line tax"><span>Sale VAT excluded from revenue</span><span id="taxAmount">—</span></div>
+<div class="line"><span>Seller revenue after sale VAT</span><span id="revenue">—</span></div>
+<div class="line tax"><span>Final value fee base</span><span id="feeBase">—</span></div>
+<div class="line"><span>eBay percentage fee</span><span id="variable">—</span></div>
+<div class="line"><span>Per-order fee</span><span id="orderFee">—</span></div>
+
+<div class="line"><span>International fee</span><span id="international">—</span></div>
+<div class="line"><span>Promoted Listings · General (Basis)</span><span id="ads">—</span></div>
+<div class="line"><span>Priority / other ads</span><span id="ppcOut">—</span></div>
+<div class="line"><span>Other percentage fees</span><span id="extra">—</span></div>
+<div class="line"><span>Listing &amp; allocated Shop fees</span><span id="listing">—</span></div>
+<div class="line tax"><span>VAT on eBay fees</span><span id="feeVatAmount">—</span></div>
+<div class="line tax"><span>Recoverable VAT on fees</span><span id="reclaimed">—</span></div>
+<div class="line"><span>eBay fees incl. VAT (before recovery)</span><span id="feeCash">—</span></div>
+<div class="line"><span>Product &amp; operating costs</span><span id="operating">—</span></div>
+<div class="line total"><span>Total economic costs</span><span id="totalCosts">—</span></div>
+<div class="bar" aria-label="Revenue allocation"><div id="barCost" class="bar-cost"></div><div id="barFee" class="bar-fee"></div><div id="barProfit" class="bar-profit"></div><div id="barLoss" class="bar-loss"></div></div>
+<div class="legend"><span><i class="dot" style="background:#9badbf"></i>Operating costs</span><span><i class="dot" style="background:#50779f"></i>Fees &amp; ads</span><span><i class="dot" id="profitDot" style="background:#279875"></i><span id="profitLegend">Profit</span></span></div>
+</section>
+<section class="card"><h2>Pricing &amp; ad limits</h2><div class="targets">
+<div class="tile"><small>Break-even item price</small><strong id="breakEven">—</strong><div class="mini">Excludes buyer-paid postage</div></div>
+<div class="tile"><small>Item price for target</small><strong id="targetPrice">—</strong><div class="mini" id="targetDescription">For your target profit</div></div>
+<div class="tile"><small>Max General ad rate</small><strong id="maxAd">—</strong><div class="mini">At break-even</div></div>
+<div class="tile"><small>Max General ad rate</small><strong id="maxAdTarget">—</strong><div class="mini">Preserving your target</div></div></div>
+<div id="priceNote" class="result-note"></div>
+</section>
+</div>
+</div>
+<details class="card"><summary>Calculation method &amp; official sources</summary>
+<p>Rates checked 1 January 2027. One item, one order on ebay.de; normal business fees for sellers at Above Standard or Top Rated. German standard VAT is 19%; some products qualify for a reduced 7% rate. Set the actual sale and fee VAT treatment for your transaction.</p>
+<ul>
+<li>Business rates are net of VAT. Category thresholds are applied progressively to the total transaction including postage and applicable tax, except the €100 sneaker qualification, modelled on the seller-entered item price. Eligible conditions in selected categories are charged a flat 5%; confirm the exact category and item condition. A Platinum Shop automatically applies its 10% final value fee discount to both percentage and fixed portions; other discounts can be entered manually.</li>
+<li>EEA-based eligible private sellers pay no final value fee. Private sellers registered outside the EEA pay 11% up to €1,990 and 2% on the excess, with €0.05 per order below €10, or €0.35 from €10. Published private selling, listing and international fees are treated as VAT-inclusive; enter advertising and extra costs before fee VAT. Adjust to your actual invoice if a different tax basis applies.</li>
+<li>International presets are for German-registered sellers on ebay.de. EEA private sellers shipping outside Germany themselves pay 5%, while eligible eBay shipping programmes are exempt. Non-German accounts should use the applicable country-specific rate; non-EEA private sellers need a manual rate for destinations outside the eurozone and Sweden.</li>
+<li>VAT on sales is removed from seller revenue only once. For a VAT-inclusive price, VAT = gross × rate / (100 + rate). Choose checkout-added VAT only if eBay collects it separately on the actual order. Enter operating costs net of recoverable VAT (or gross when not reclaimable). Fee VAT and recovery are separate inputs. For German businesses, 19% and full recovery are example assumptions, not recommendations.</li>
+<li>Listing and upgrade costs are entered manually per sale. Monthly Shop charges are divided by your estimated sales volume. General (Basis) ad fees are a percentage of buyer-paid sale value; enter 0 when no ad fee applies, or allocate the actual per-sale Priority (Premium) cost.</li>
+<li>Profit is before income or corporation tax. Estimates may differ from eBay's invoice due to rounding, seller-specific offers, discounts or tax treatment. Vehicles, eBay Live, margin VAT schemes, multi-item orders, currency conversion and refunds are not modelled. Low-performance seller schedules must be entered manually where applicable.</li>
+</ul>
+<p><strong>Official sources:</strong> <a href="https://www.ebay.de/help/selling/selling-fees/store-fees?id=4809" target="_blank" rel="noopener">Business selling fees</a> · <a href="https://www.ebay.de/help/selling/fees-credits-invoices/private-seller-fees?id=4822" target="_blank" rel="noopener">Private seller fees</a> · <a href="https://www.ebay.de/help/selling/fees-credits-invoices/verkaufsprovision-bei-servicestatus-unterdurchschnittlich?id=5103" target="_blank" rel="noopener">Low service standards</a> · <a href="https://www.ebay.de/help/selling/listings/listing-tips/promoted-listings?id=4164" target="_blank" rel="noopener">Basis ads</a> · <a href="https://www.ebay.de/help/selling/fees-credits-invoices/umsatzsteuer-auf-ebaygebhren-fr-verkufer-und-nutzer-aus-deutschland?id=4837" target="_blank" rel="noopener">VAT on eBay fees</a> · <a href="https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/" target="_blank" rel="noopener">EU VAT rates</a></p></details>
+<p class="fineprint">Best Commerce Tools · DE Version 1.0 · All calculations run locally in your browser.</p>
+</main><footer><div class="wrap"><span>© Best Commerce 2027</span><a href="https://bestcommerce.pro">Amazon &amp; eBay marketplace services</a></div></footer>
+<script>
+"use strict";
+const flat=r=>[[Infinity,r]],tier=(r,t,u)=>[[t,r],[Infinity,u]];
+// Name, ordinary rate rule, qualifying condition discount, Shop threshold if applicable.
+const categories={
+ general:["Standard: home & living (#11700)",flat(14),true],
+ sport:["Sport (#888)",flat(14),true],
+ travel:["Travel (#3252)",flat(14),true],
+ misc:["Miscellaneous (#99)",flat(14),true],
+ baby:["Baby (#2984)",flat(14),true],
+ craft:["Craft & art supplies (#14339)",flat(14),true],
+ food:["Gourmet food (#14308)",flat(14),true],
+ pets:["Pet supplies (#1281)",flat(14),true],
+ business:["Business & industrial (#12576)",flat(14),true],
+ office:["Office & stationery (#9815)",flat(14),true],
+ garden:["Garden & patio (#159912)",flat(13),true],
+ diy:["DIY & home improvement (#3187)",flat(13),true],
+ devices:["Electronics & appliances — devices (incl. computers, smartphones, cameras, TVs, consoles)",flat(7),true],
+ accessories:["Electronics — accessories (incl. cables, printer, phone, camera & PC accessories)",flat(12),true],
+ auto:["Vehicle parts & accessories (#131090)",tier(12,990,3)],
+ autoElectronics:["Vehicle electronics, GPS, charging & dashcams",tier(6.5,990,3),false,300],
+ wheels:["Vehicle rims, wheels & tyres",tier(6.5,990,3)],
+ motorGear:["Motor clothing, protection, carrying systems & motor oil",tier(11,990,3)],
+ clothing:["Clothing & accessories (#11450)",tier(12,990,3)],
+ trainers:["Men’s / women’s sneakers (#15709, #95672)",tier(12,990,3)],
+ jewellery:["Jewellery & watches — general (#281)",tier(16,990,3),false,500],
+ watches:["Watches, parts & accessories (#260324)",tier(14,990,3),false,400],
+ wristwatches:["Wrist / pocket / collectible / other watches & eligible watch accessories",tier(11,990,3),false,400],
+ coins:["Coins (#11116)",tier(6.5,990,3)],
+ media:["Films & series, music, books, games & tickets",tier(12,990,3)],
+ instruments:["Musical instruments (#619)",flat(11),true],
+ model:["Model making (#22128)",tier(11,990,3)],
+ tcg:["Trading cards & collectible card games",tier(11,990,3)],
+ art:["Antiques & art (#353)",tier(12,990,3)],
+ beauty:["Beauty & health (#26395), excluding electrical devices",tier(12,990,3)],
+ stamps:["Stamps (#260)",tier(12,990,3)],
+ collectibles:["Collectibles (#1), excluding specified trading cards and NFTs",tier(12,990,3)],
+ toys:["Toys (#220)",tier(12,990,3)],
+ nft:["Eligible NFT categories",flat(5)],
+ custom:["Custom rate / other category / lower service standard",null]
+};
+const plans={business:{none:["No Shop",0,"Fixed-price listing €0.35; auction €0.50."],basic:["Basic (Basis)",39.95,"400 fixed-price listings, then €0.10 each; 40 qualifying auctions, then €0.50."],top:["Top",79.95,"2,500 fixed-price listings, then €0.05 each; 100 qualifying auctions, then €0.50."],premium:["Premium",299.95,"Unlimited fixed-price listings; 250 qualifying auctions, then €0.50."],platinum:["Platinum (Platin)",4999.95,"Unlimited fixed-price listings; 400 qualifying auctions, then €0.50."]},eea:{none:["No Shop",0,"320 ordinary free listings per month plus qualifying auction allowance."]},nonEEA:{none:["No Shop",0,"Enter actual listing and upgrade charges manually."]}};
+const destinations={
+ business:{domestic:["Germany / eurozone / Sweden / eligible eBay International Shipping",0],europe:["Other Europe, US & Canada (German registration)",1.6],uk:["UK (German registration)",1.2],other:["Other countries (German registration)",3.3],custom:["Other account / custom rate",0]},
+ eea:{domestic:["Germany / eligible eBay shipping programme",0],outside:["Self-arranged shipping outside Germany (German registration)",5],custom:["Other account / custom rate (VAT-inclusive)",0]},
+ nonEEA:{domestic:["Eurozone / Sweden",0],custom:["Other destination / account-specific rate (VAT-inclusive)",0]}
+};
+const $=id=>document.getElementById(id);
+const round=n=>Math.round((n+Number.EPSILON)*100)/100;
+const currency=new Intl.NumberFormat("en-IE",{style:"currency",currency:"EUR"});
+const money=n=>Number.isFinite(n)?currency.format(n):"—";
+const pct=n=>Number.isFinite(n)?n.toFixed(2)+"%":"—";
+function feeRaw(base,rule){let amount=0,prev=0;for(const [limit,rate] of rule){amount+=Math.max(0,Math.min(base,limit)-prev)*rate/100;if(base<=limit)break;prev=limit}return amount}
+function getRule(c,p){
+ if(c.seller==="eea")return flat(0);
+ if(c.seller==="nonEEA")return tier(11,1990,2);
+ if(c.category==="custom")return c.customThreshold>0?tier(c.customRate,c.customThreshold,c.customOver):flat(c.customRate);
+ const cat=categories[c.category];
+ if(cat[2]&&c.condition==="used")return flat(5);
+ if(c.category==="trainers")return p>=100?tier(7,990,3):flat(12);
+ if(cat[3]&&c.store!=="none")return tier(cat[1][0][1],cat[3],3);
+ return cat[1];
+}
+function internationalRate(c){return c.destination==="custom"?c.intCustom:destinations[c.seller][c.destination][1]}
+function discountRate(c){return c.seller==="business"?(c.discount===null?(c.store==="platinum"?10:0):c.discount):0}
+function calculate(c,p=c.price,adRate=c.adRate,rounded=true){
+ const r=rounded?round:x=>x, business=c.seller==="business",eea=c.seller==="eea",v=eea||c.vatMode==="none"?0:c.saleVat/100;
+ const subtotal=r(p+c.shipping),added=!eea&&c.vatMode==="ebayAdded";
+ const taxAmount=r(added?subtotal*v:subtotal*v/(1+v));
+ const gross=r(subtotal+(added?taxAmount:0)),revenue=r(added?subtotal:subtotal-taxAmount);
+ const feeBase=eea?0:gross,discount=1-discountRate(c)/100;
+ const variable=r(feeRaw(feeBase,getRule(c,p))*discount);
+ const fixed=eea?0:business?(c.category==="custom"?c.customOrder:(gross<=10?.35:.45)):(gross<10?.05:.35);
+ const orderFee=r(fixed*discount);
+ const international=r(gross*internationalRate(c)/100),ads=r(gross*adRate/100),extra=r(gross*c.extraRate/100);
+ const listing=r(c.insertion+plans[c.seller][c.store][1]/Math.max(1,c.monthly)),ppcOut=r(c.ppc);
+ const preVat=r(variable+orderFee+international+ads+ppcOut+extra+listing);
+ const taxable=business?preVat:ads+ppcOut+extra;
+ const feeVatAmount=r(taxable*c.feeVat/100),reclaimed=r(feeVatAmount*c.recover/100);
+ const feeCash=r(preVat+feeVatAmount),fees=r(feeCash-reclaimed),operating=r(c.cost+c.delivery+c.packaging+c.other);
+ const totalCosts=r(operating+fees),profit=r(revenue-totalCosts);
+ return {subtotal,gross,revenue,taxAmount,feeBase,variable,orderFee,international,ads,ppcOut,extra,listing,feeVatAmount,reclaimed,feeCash,fees,operating,totalCosts,profit,margin:revenue>0?profit/revenue*100:NaN,roi:c.cost>0?profit/c.cost*100:NaN};
+}
+const targetValue=(c,r)=>c.targetType==="margin"?r.revenue*c.target/100:c.target;
+function objective(c,p,kind,rounded=true){const a=calculate(c,p,c.adRate,rounded);return a.profit-(kind==="target"?targetValue(c,a):0)}
+// Each fee segment is linear before rounding. Scan cent values near roots and every threshold,
+// including the order fee step and sneaker condition. This handles fee discontinuities.
+function solvePrice(c,kind){
+ const max=1000000,v=c.seller==="eea"||c.vatMode==="none"?0:c.saleVat/100;
+ const factor=c.vatMode==="ebayAdded"&&c.seller!=="eea"?1+v:1;
+ const bounds=[0,max,10/factor-c.shipping];
+ for(const [limit] of getRule(c,c.price))if(Number.isFinite(limit))bounds.push(limit/factor-c.shipping);
+ if(c.seller==="business"&&c.category==="trainers")bounds.push(100,990/factor-c.shipping);
+ const points=[...new Set(bounds.filter(x=>x>=0&&x<=max).sort((a,b)=>a-b))];
+ const valid=p=>objective(c,p,kind)>=-1e-7;
+ const scan=(a,b)=>{for(let k=Math.max(0,Math.ceil((a-1e-8)*100)),z=Math.min(max*100,Math.floor((b+1e-8)*100));k<=z;k++)if(valid(k/100))return k/100;return null};
+ for(let i=0;i<points.length;i++){
+  const lo=points[i],hi=points[i+1]??lo,edge=scan(lo-.04,lo+.05);if(edge!==null)return edge;
+  if(hi-lo<=.10)continue;
+  const left=lo+.04,right=hi-.04,fl=objective(c,left,kind,false),fr=objective(c,right,kind,false),g=(fr-fl)/(right-left);
+  if(fl>=-.15){const hit=scan(left,Math.min(right,left+Math.min(180,.3/Math.max(Math.abs(g),.001))));if(hit!==null)return hit}
+  if(g>1e-9){const root=left-fl/g,pad=Math.min(180,.19/g+.07);if(root<=right+pad&&root>=left-pad){const hit=scan(Math.max(left,root-pad),Math.min(right,root+pad));if(hit!==null)return hit}}
+  const last=scan(Math.max(lo,hi-.06),hi-.01);if(last!==null)return last;
+ }
+ return null;
+}
+function maxRate(c,result,kind){
+ if(result.gross<=0)return null;
+ const okay=rate=>{const a=calculate(c,c.price,rate);return a.profit-(kind==="target"?targetValue(c,a):0)>=-1e-7};
+ if(!okay(0))return null;let lo=0,hi=10000;while(lo<hi){const mid=Math.ceil((lo+hi)/2);if(okay(mid/100))lo=mid;else hi=mid-1}return lo/100;
+}
+function ruleText(c){
+ if(c.seller==="eea")return "No final value fee for eligible EEA private sales on eBay.de. Optional services and international fees may still apply.";
+ const t=getRule(c,c.price).map(([limit,rate],i,all)=>rate+"% "+(limit===Infinity?(i?"above "+money(all[i-1][0]):"on the fee base"):(i?money(all[i-1][0])+"–"+money(limit):"up to "+money(limit)))).join(" · ");
+ if(c.seller==="nonEEA")return t+"; €0.05 on orders below €10, otherwise €0.35. Published private rates.";
+ return t+"; "+(c.category==="custom"?money(c.customOrder)+" per order":"€0.35 up to €10; €0.45 above €10")+(discountRate(c)?"; "+discountRate(c)+"% discount on the final value fee":"")+". Before VAT.";
+}
+const fields=["price","shipping","saleVat","cost","delivery","packaging","insertion","other","adRate","ppc","extraRate","discount","feeVat","recover","monthly","customRate","customOrder","customThreshold","customOver","intCustom","target"];
+function readConfig(){
+ const c={seller:$("seller").value,category:$("category").value,condition:$("condition").value,store:$("store").value,vatMode:$("vatMode").value,destination:$("destination").value,targetType:$("targetType").value};
+ let invalid=false;
+ for(const id of fields){const e=$(id),value=e.value===""?(["discount","customThreshold"].includes(id)?null:0):Number(e.value),hidden=e.closest("[hidden]")!==null;
+  const bad=!hidden&&(e.validity.badInput||(value!==null&&(!Number.isFinite(value)||value<Number(e.min||0)||value>Number(e.max||1e6)))||(e.required&&e.value===""));
+  e.closest(".inputwrap")?.classList.toggle("invalid",bad);if(bad)invalid=true;c[id]=value;
+ }
+ if(c.seller==="eea"){c.vatMode="none";c.saleVat=0}
+ if(c.seller!=="business"){c.discount=0;c.monthly=1}
+ if(c.destination==="custom"&&$("intCustom").value===""){invalid=true;$("intCustom").closest(".inputwrap")?.classList.add("invalid")}
+ return invalid?null:c;
+}
+const outputs=["profit","margin","roi","fees","gross","revenue","taxAmount","feeBase","variable","orderFee","international","ads","ppcOut","extra","listing","feeVatAmount","reclaimed","feeCash","operating","totalCosts","breakEven","targetPrice","maxAd","maxAdTarget"];
+const write=(id,v)=>$(id).textContent=v;
+function fill(id,data){const e=$(id);e.replaceChildren();for(const [key,[name]] of Object.entries(data)){const opt=document.createElement("option");opt.value=key;opt.textContent=name;e.append(opt)}}
+let oldSeller=null;
+function syncSeller(){
+ const s=$("seller").value,b=s==="business",eea=s==="eea";
+ if(s!==oldSeller){
+  fill("store",plans[s]);fill("destination",destinations[s]);
+  $("insertion").value=b?".35":"0";$("recover").value=b?"100":"0";$("vatMode").value=b?"seller":"none";
+  $("intCustom").value="";oldSeller=s;
+ }
+ for(const id of ["categoryField","storeField","monthlyField","discountField"])$(id).hidden=!b;
+ $("conditionField").hidden=!b||!categories[$("category").value]?.[2];
+ $("vatModeField").hidden=eea;$("saleVatField").hidden=eea||$("vatMode").value==="none";
+ $("customFields").hidden=!b||$("category").value!=="custom";
+ $("intCustomField").hidden=$("destination").value!=="custom";
+ write("priceHint",eea?"Enter the price paid to you by the buyer.":$("vatMode").value==="ebayAdded"?"Enter the price before VAT added separately at checkout.":"Enter the buyer-facing price, including VAT if applicable.");
+ write("listingHint",b?"Enter before VAT, including unsold-listing costs per sale.":"Enter VAT-inclusive listing or upgrade costs per sale.");
+ write("adHint",b?"Enter 0 if no ad fee applies; enter before fee VAT.":"Enter the rate before fee VAT (0 if no fee applies). Convert a VAT-inclusive invoiced rate first.");
+ write("sellerNotice",b?"Standard rates apply to Above Standard / Top Rated sellers. Use Custom rate for different account terms.":eea?"This option is only for eligible private sellers registered in the EEA.":"For private sellers outside the EEA. Choose the actual international rate for your account.");
+}
+function render(){
+ syncSeller();
+ const isMargin=$("targetType").value==="margin";$("target").max=isMargin?100:1000000;
+ write("targetLabel",isMargin?"Target profit margin":"Target profit");write("targetUnit",isMargin?"%":"€");
+ const c=readConfig();$("error").classList.toggle("visible",!c);
+ if(!c){write("error","Enter valid values in the highlighted fields, including the actual custom international rate.");outputs.forEach(id=>write(id,"—"));return}
+ write("rateSummary",ruleText(c));const plan=plans[c.seller][c.store];
+ write("shopSummary",(plan[1]?plan[0]+" Shop: "+money(plan[1])+"/month, "+money(plan[1]/c.monthly)+" allocated per sale before VAT. ":"")+plan[2]+" Enter actual listing costs below.");
+ const result=calculate(c);$("profit").classList.toggle("loss",result.profit<0);write("profit",money(result.profit));write("margin",pct(result.margin));write("roi",pct(result.roi));
+ for(const id of ["fees","gross","revenue","taxAmount","feeBase","variable","orderFee","international","ads","ppcOut","extra","listing","feeVatAmount","reclaimed","feeCash","operating","totalCosts"])write(id,money(result[id]));
+ const denom=Math.max(result.revenue,result.totalCosts,1),covered=result.totalCosts>result.revenue&&result.totalCosts>0?Math.max(0,result.revenue)/result.totalCosts:1;
+ $("barCost").style.width=100*result.operating*covered/denom+"%";$("barFee").style.width=100*result.fees*covered/denom+"%";
+ $("barProfit").style.width=100*Math.max(0,result.profit)/denom+"%";$("barLoss").style.width=100*Math.max(0,-result.profit)/denom+"%";$("profitDot").style.background=result.profit<0?"#cf6374":"#279875";write("profitLegend",result.profit<0?"Loss "+money(-result.profit):"Profit");
+ const b=solvePrice(c,"break"),t=solvePrice(c,"target"),m=maxRate(c,result,"break"),mt=maxRate(c,result,"target");
+ write("breakEven",b===null?"Not found":money(b));write("targetPrice",t===null?"Not found":money(t));write("maxAd",m===null?"Not feasible":pct(m));write("maxAdTarget",mt===null?"Not feasible":pct(mt));write("targetDescription",isMargin?"For "+pct(c.target)+" margin":"For "+money(c.target)+" profit");
+ write("priceNote",((b===null||t===null)?"No qualifying price found within €0–€1,000,000. ":"")+"Estimates use the same sale VAT treatment and costs. "+((m!==null&&m>0&&m<2)||(mt!==null&&mt>0&&mt<2)?"Basis campaigns require at least 2%.":""));
+}
+function init(){
+ fill("category",categories);
+ $("calculator").addEventListener("submit",e=>e.preventDefault());
+ $("calculator").addEventListener("input",render);$("calculator").addEventListener("change",render);
+ $("reset").addEventListener("click",()=>{$("calculator").reset();$("category").value="general";oldSeller=null;write("feedback","");render()});
+ $("copy").addEventListener("click",async()=>{
+  const c=readConfig();if(!c){write("feedback","Correct the highlighted inputs first.");return}const a=calculate(c);
+  const report=["Best Commerce · eBay Germany profit calculation",c.seller==="business"?categories[c.category][0]:c.seller==="eea"?"EEA private seller":"Non-EEA private seller","Item price: "+money(c.price),"Buyer total: "+money(a.gross),"Seller revenue after VAT: "+money(a.revenue),"eBay fees paid: "+money(a.feeCash),"Recoverable fee VAT: "+money(a.reclaimed),"Operating costs: "+money(a.operating),"Economic profit: "+money(a.profit),"Margin: "+pct(a.margin),"ROI: "+pct(a.roi),"Break-even: "+$("breakEven").textContent,"Target price: "+$("targetPrice").textContent].join("\n");
+  try{await navigator.clipboard.writeText(report);write("feedback","Copied.")}catch{const q=document.createElement("textarea");q.value=report;document.body.append(q);q.select();let ok=false;try{ok=document.execCommand("copy")}catch{}q.remove();write("feedback",ok?"Copied.":"Copy unavailable; use Print / PDF.")}
+ });
+ $("print").addEventListener("click",()=>window.print());render();
+}
+if(typeof document!=="undefined")init();
+
+</script></body></html>
