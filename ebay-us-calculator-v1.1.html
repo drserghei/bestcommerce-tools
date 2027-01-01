@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Estimate eBay US selling fees, advertising costs, net profit, ROI and break-even prices with Best Commerce Tools.">
+<title>eBay US Profit Calculator | Best Commerce</title>
+<style>
+:root{--navy:#0a2540;--navy2:#173b5b;--gold:#c7a45b;--bg:#f3f6f9;--white:#fff;--ink:#15283a;--muted:#637487;--border:#dae3eb;--green:#087b5b;--red:#ba3850;--shadow:0 6px 24px #0a254009}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:var(--navy2);text-underline-offset:3px}header{background:var(--navy);color:#fff}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 0}.brand{font-size:16px;font-weight:800;letter-spacing:1.8px;color:white;text-decoration:none}.brand span{color:var(--gold)}.headerlink{color:#dce8f4;font-size:13px;text-decoration:none}.wrap{max-width:1160px;width:calc(100% - 40px);margin:0 auto}main{padding:29px 0 35px}h1{font-size:clamp(27px,4.4vw,39px);line-height:1.13;letter-spacing:-1.3px;margin:0 0 8px;color:var(--navy)}h2{font-size:18px;letter-spacing:-.3px;margin:0 0 14px}h3{margin:0 0 9px;font-size:15px}p{margin:0}.sub{color:var(--muted)}.title-row{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:25px}.market{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--navy);background:#e7eef5;border:1px solid #d8e2ed;padding:7px 12px;border-radius:7px}.market span{font-size:19px}.layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:22px;align-items:start}.card{background:#fff;border:1px solid var(--border);border-radius:15px;box-shadow:var(--shadow);padding:22px}.section{padding:19px 0;border-top:1px solid var(--border)}.section:first-of-type{border-top:0;padding-top:0}.section:last-child{padding-bottom:0}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 13px}.span2{grid-column:1/-1}label{display:block;font-size:13px;font-weight:650;color:#35495c;margin-bottom:5px}.inputwrap{display:flex;align-items:center;border:1px solid #c9d5e0;border-radius:8px;min-height:43px;background:#fff;overflow:hidden}.inputwrap:focus-within,select:focus{outline:2px solid #b0cbe1;outline-offset:1px;border-color:#507495}.inputwrap span{color:var(--muted);padding:0 11px;font-weight:600;font-size:14px}.inputwrap input{width:100%;min-width:0;border:0;outline:0;padding:10px 9px;font:inherit;font-variant-numeric:tabular-nums;background:transparent;color:var(--ink)}.inputwrap.invalid{border:2px solid var(--red)}select{width:100%;height:43px;border:1px solid #c9d5e0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;padding:8px 10px}.hint{font-size:12px;color:var(--muted);line-height:1.45;margin-top:5px}.rule{background:#eef4f9;border-radius:7px;padding:10px 12px;margin-top:10px;font-size:13px;color:var(--navy2)}.check{display:flex;align-items:center;gap:8px;font-weight:500;font-size:13px;margin-top:10px}.check input{accent-color:var(--navy);width:16px;height:16px}.btnrow{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:17px}button{font:inherit;font-weight:650;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #bfccd9;color:var(--navy);background:#fff}button:hover{background:#edf3f8}button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}button.primary:hover{background:var(--navy2)}button:focus-visible,a:focus-visible{outline:3px solid #bf9c55;outline-offset:2px}.results{position:sticky;top:18px;display:grid;gap:15px}.summary{background:var(--navy);color:white;padding:23px;border-radius:15px;box-shadow:var(--shadow)}.summary p{color:#c4d4e3;font-size:13px}.profit{font-size:clamp(37px,5vw,50px);line-height:1.15;letter-spacing:-1.4px;font-weight:800;font-variant-numeric:tabular-nums;margin:7px 0 16px;color:#b8ebd5}.profit.loss{color:#ffbcc9}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid #ffffff26;padding-top:14px}.metrics small{display:block;color:#bfccda;font-size:12px;margin-bottom:4px}.metrics strong{display:block;font-size:20px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.breakdown .line{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #eaf0f4;padding:9px 0;font-size:14px}.breakdown .line span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}.line.total{border-bottom:0;border-top:1px solid var(--border);font-weight:750;margin-top:6px;padding-top:12px}.line.tax{color:var(--muted);font-size:13px}.bar{height:12px;display:flex;overflow:hidden;border-radius:5px;background:#e3eaf0;margin:15px 0 10px}.bar div{width:0;transition:width .18s}.bar-cost{background:#9badbf}.bar-fee{background:#50779f}.bar-profit{background:#279875}.bar-loss{background:#cf6374}.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.targets{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{border:1px solid var(--border);padding:13px;border-radius:10px;background:#f9fbfd;min-width:0}.tile small{font-size:12px;color:var(--muted);display:block}.tile strong{font-size:23px;color:var(--navy);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.tile .mini{font-size:11px;color:var(--muted);margin-top:3px}.result-note{font-size:12px;color:var(--muted);margin-top:9px}.alert{display:none;background:#fff1e4;border:1px solid #eec7a1;color:#7a3d12;font-size:13px;padding:10px 12px;border-radius:8px;margin-top:10px}.alert.visible{display:block}details{margin-top:18px}summary{cursor:pointer;font-weight:650;color:var(--navy);font-size:14px}details p,details ul{font-size:13px;color:var(--muted);margin-top:10px}details ul{padding-left:19px}.fineprint{margin-top:18px;font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--border);padding:17px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}[hidden]{display:none!important}
+@media(max-width:840px){.layout{grid-template-columns:1fr}.results{position:static}.wrap{width:calc(100% - 28px)}.title-row{align-items:flex-start;flex-direction:column;gap:12px}.card,.summary{padding:18px}}@media(max-width:400px){.fields{grid-template-columns:1fr}.span2{grid-column:auto}.metrics strong{font-size:17px}.targets{grid-template-columns:1fr}.headerlink{font-size:11px}.brand{font-size:13px}}
+@media print{body{background:white}.wrap{width:100%;max-width:none}.layout{grid-template-columns:1fr 1fr;gap:12px}.results{position:static}.card,.summary{box-shadow:none;break-inside:avoid}.btnrow,.headerlink{display:none}.summary{background:#fff;color:#14283d;border:1px solid #cad7e0}.summary p,.metrics small{color:#52697c}.profit,.profit.loss{color:#14283d}header{background:white;color:#14283d}.brand{color:#14283d}.brand span{color:#927333}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="https://bestcommerce.pro"><span>BEST</span> COMMERCE</a><a class="headerlink" href="https://bestcommerce.pro">Marketplace services ↗</a></div></header>
+<main class="wrap">
+<div class="title-row"><div><h1>eBay US profit calculator</h1><p class="sub">Calculate your selling fees, estimated profit and selling price.</p></div><div class="market"><span>🇺🇸</span> United States · USD</div></div>
+<div class="layout">
+<form id="calculator" class="card" novalidate>
+<div class="section">
+<h2>Marketplace settings</h2>
+<div class="fields">
+<div><label for="store">eBay Store subscription</label><select id="store"><option value="none">No Store</option><option value="starter">Starter</option><option value="basic">Basic</option><option value="premium">Premium</option><option value="anchor">Anchor</option><option value="enterprise">Enterprise</option></select></div>
+<div><label for="category">Product category</label><select id="category"></select></div>
+</div>
+<div id="rateSummary" class="rule"></div>
+<div id="customFields" class="fields" hidden style="margin-top:12px">
+<div><label for="customRate">Custom FVF rate (%)</label><div class="inputwrap"><input id="customRate" type="number" min="0" max="100" step=".01" value="13.6"><span>%</span></div></div>
+<div><label for="customOrder">Custom per-order fee</label><div class="inputwrap"><span>$</span><input id="customOrder" type="number" min="0" max="1000000" step=".01" value=".4"></div></div>
+<div class="span2 hint">Custom fees use one flat percentage and the fixed amount you enter.</div>
+</div>
+</div>
+<div class="section">
+<h2>Sale details</h2>
+<div class="fields">
+<div><label for="price">Item selling price</label><div class="inputwrap"><span>$</span><input id="price" type="number" min="0" max="1000000" step=".01" value="100" required></div></div>
+<div><label for="shipping">Shipping paid by buyer</label><div class="inputwrap"><span>$</span><input id="shipping" type="number" min="0" max="1000000" step=".01" value="10"></div></div>
+<div><label for="tax">Estimated buyer sales tax</label><div class="inputwrap"><input id="tax" type="number" min="0" max="100" step=".01" value="8"><span>%</span></div><div class="hint">Included in fee base, not your revenue.</div></div>
+<div><label for="feeShipping">Shipping in FVF base (optional)</label><div class="inputwrap"><span>$</span><input id="feeShipping" type="number" min="0" max="1000000" step=".01" placeholder="Same as buyer shipping"></div><div class="hint">Override for eBay shipping exceptions.</div></div>
+</div>
+<label class="check"><input type="checkbox" id="taxShipping" checked> Apply sales tax to shipping as well</label>
+</div>
+<div class="section">
+<h2>Product &amp; fulfillment costs</h2>
+<div class="fields">
+<div><label for="cost">Product cost (COGS)</label><div class="inputwrap"><span>$</span><input id="cost" type="number" min="0" max="1000000" step=".01" value="40"></div></div>
+<div><label for="delivery">Actual shipping cost</label><div class="inputwrap"><span>$</span><input id="delivery" type="number" min="0" max="1000000" step=".01" value="12"></div></div>
+<div><label for="packaging">Packaging &amp; handling cost</label><div class="inputwrap"><span>$</span><input id="packaging" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div><label for="insertion">Listing / upgrade fees</label><div class="inputwrap"><span>$</span><input id="insertion" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div><label for="storeCost">Allocated Store cost per sale</label><div class="inputwrap"><span>$</span><input id="storeCost" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div><label for="other">Other costs per sale</label><div class="inputwrap"><span>$</span><input id="other" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+</div></div>
+<div class="section">
+<h2>Advertising &amp; adjustments</h2>
+<div class="fields">
+<div><label for="adRate">Promoted Listings · General</label><div class="inputwrap"><input id="adRate" type="number" min="0" max="100" step=".01" value="5"><span>%</span></div><div class="hint">Enter 0 for an organic sale.</div></div>
+<div><label for="ppc">Priority / other ad cost per sale</label><div class="inputwrap"><span>$</span><input id="ppc" type="number" min="0" max="1000000" step=".01" value="0"></div></div>
+<div><label for="extraRate">Extra fee on transaction total</label><div class="inputwrap"><input id="extraRate" type="number" min="0" max="100" step=".01" value="0"><span>%</span></div><div class="hint">Optional international or other surcharge estimate.</div></div>
+<div><label for="discount">Discount on percentage FVF</label><div class="inputwrap"><input id="discount" type="number" min="0" max="100" step=".01" value="0"><span>%</span></div><div class="hint">Only if an eligible fee discount applies.</div></div>
+</div>
+</div>
+<div class="section"><h2>Profit target</h2><div class="fields">
+<div><label for="targetType">Target type</label><select id="targetType"><option value="profit">Profit in USD</option><option value="margin">Margin (%)</option></select></div>
+<div><label id="targetLabel" for="target">Target profit</label><div class="inputwrap"><input id="target" type="number" min="0" max="1000000" step=".01" value="25"><span id="targetUnit">$</span></div></div>
+</div><div class="alert" id="error" role="alert"></div>
+<div class="btnrow"><button type="button" id="reset">Reset example</button><button type="button" id="copy" class="primary">Copy calculation</button><button type="button" id="print">Print / PDF</button><span class="hint" id="feedback" role="status"></span></div>
+</div>
+</form>
+<div class="results" aria-live="polite">
+<section class="summary"><p>Estimated net profit per sale</p><div id="profit" class="profit">—</div>
+<div class="metrics"><div><small>Profit margin</small><strong id="margin">—</strong></div><div><small>ROI on COGS</small><strong id="roi">—</strong></div><div><small>Total selling fees</small><strong id="fees">—</strong></div></div></section>
+<section class="card breakdown"><h2>Sale breakdown</h2>
+<div class="line"><span>Seller revenue</span><span id="revenue">—</span></div>
+<div class="line tax"><span>Buyer sales tax (not revenue)</span><span id="taxAmount">—</span></div>
+<div class="line tax"><span>Final value fee base</span><span id="feeBase">—</span></div>
+<div class="line"><span>eBay percentage fee</span><span id="variable">—</span></div>
+<div class="line"><span>Per-order fee</span><span id="orderFee">—</span></div>
+<div class="line"><span>Promoted Listings · General</span><span id="ads">—</span></div>
+<div class="line"><span>Priority / other ad costs</span><span id="ppcOut">—</span></div>
+<div class="line"><span>Extra percentage fees</span><span id="extra">—</span></div>
+<div class="line"><span>Listing &amp; Store costs</span><span id="listingOut">—</span></div>
+<div class="line"><span>Product, delivery &amp; other costs</span><span id="costOut">—</span></div>
+<div class="line total"><span>Total costs</span><span id="totalCosts">—</span></div>
+<div class="bar" aria-label="Revenue allocation"><div id="barCost" class="bar-cost"></div><div id="barFee" class="bar-fee"></div><div id="barProfit" class="bar-profit"></div><div id="barLoss" class="bar-loss"></div></div>
+<div class="legend"><span><i class="dot" style="background:#9badbf"></i>Operating costs</span><span><i class="dot" style="background:#50779f"></i>Fees &amp; ads</span><span><i class="dot" id="profitDot" style="background:#279875"></i><span id="profitLegend">Profit</span></span></div>
+</section>
+<section class="card"><h2>Pricing &amp; ad limits</h2><div class="targets">
+<div class="tile"><small>Break-even item price</small><strong id="breakEven">—</strong><div class="mini">Before buyer-paid shipping</div></div>
+<div class="tile"><small>Item price for target</small><strong id="targetPrice">—</strong><div class="mini" id="targetDescription">For your target profit</div></div>
+<div class="tile"><small>Max General ad rate</small><strong id="maxAd">—</strong><div class="mini">At break-even</div></div>
+<div class="tile"><small>Max General ad rate</small><strong id="maxAdTarget">—</strong><div class="mini">Preserving your target</div></div></div>
+<div id="priceNote" class="result-note">Prices and ad limits are estimates based on your current input costs.</div>
+</section>
+</div>
+</div>
+<details class="card"><summary>Calculation method &amp; official eBay sources</summary>
+<p>One item in one order. Fee tiers apply to the sale amount including estimated buyer tax, not just the listing price. General ads are charged on the full buyer transaction total when applicable. Priority campaigns are modeled as a manually entered average cost per sale. Store fees are allocated manually per sale.</p>
+<ul><li>Profit = seller revenue − selling fees − operating costs. Sales tax collected by eBay is excluded from seller revenue.</li><li>Margin = profit / seller revenue. ROI = profit / product cost (COGS), undefined when COGS is zero.</li><li>Estimates assume a single item, a single category, no refunds, and US dollar amounts. Actual tax, international fees, seller status, exceptional fulfillment and category rules can differ. Enter extra charges or a custom FVF rate where applicable. Income tax is not included.</li><li>Rate table checked January 1, 2027: <a target="_blank" rel="noopener noreferrer" href="https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822">US selling fees</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4809">Store selling fees</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.ebay.com/help/selling/promoted-listings/promoted-listings-standard?id=4164">General advertising fees</a>.</li></ul>
+<p>Category presets do not cover every subcategory. Confirm the exact category rate on eBay. This tool is not affiliated with eBay.</p>
+</details>
+<p class="fineprint">Best Commerce Tools · Version 1.1 · All calculations run locally in your browser.</p>
+</main>
+<footer><div class="wrap"><span>© Best Commerce 2027</span><a href="https://bestcommerce.pro">Amazon &amp; eBay marketplace services</a></div></footer>
+<script>
+"use strict";
+// Fee data: finite marginal tiers, or a rate applied to the entire fee base.
+// Thresholds are total amount including buyer tax, not item list price.
+const tiers=(...segments)=>({kind:"tier",segments});
+const whole=(...segments)=>({kind:"whole",segments});
+const tier=(rate,limit=7500,upper=2.35)=>tiers([limit,rate],[Infinity,upper]);
+const flat=rate=>tiers([Infinity,rate]);
+const common=tier(13.6), storeCommon=tier(12.7,2500);
+const feeCategories={
+ general:["Most categories",common,storeCommon],
+ auto:["Auto parts / tools (most)",common,tier(11.5,1000)],
+ tires:["Auto parts · eligible tires / wheels",common,tier(9.5,1000)],
+ apparelAuto:["Auto parts · apparel / gear",common,tier(12.7,1000)],
+ carTech:["Auto parts · in-car technology / GPS",common,tier(9.35,1000)],
+ electronics:["Cameras / phones / electronics (most)",common,tier(9.35,2500)],
+ computers:["Computers / networking (most)",common,tier(9.35,2500)],
+ computerSpecific:["Selected laptops / desktops / tablets / components / printers",common,tier(7.35,2500)],
+ media:["Books / movies / music (excl. vinyl)",tier(15.3),tier(15.3,2500)],
+ vinyl:["Vinyl records",common,storeCommon],
+ cards:["Trading cards / comics (eligible)",tier(13.25),tier(12.35,2500)],
+ coins:["Coins and paper money (not bullion)",tier(13.25),tier(9,4000)],
+ bullion:["Bullion",whole([7500,13.6],[Infinity,7]),whole([1500,7.5],[10000,5],[Infinity,4.5])],
+ handbags:["Women's bags / handbags",whole([2000,15],[Infinity,9]),whole([2000,13],[Infinity,7])],
+ jewelry:["Jewelry (not watches)",whole([5000,15],[Infinity,9]),whole([5000,13],[Infinity,7])],
+ watches:["Watches, parts & accessories",tiers([1000,15],[7500,6.5],[Infinity,3]),tiers([1000,12.5],[5000,4],[Infinity,3])],
+ sneakers:["Men's / women's athletic shoes",whole([149.99,13.6],[Infinity,8]),whole([149.99,12.7],[Infinity,7])],
+ guitars:["Guitars & basses",tier(6.7),tier(6.7,2500)],
+ instruments:["Musical instruments (most)",common,tier(10.35,2500)],
+ audio:["DJ / pro audio equipment",common,tier(9.35,2500)],
+ stamps:["Stamps",common,tier(9.7,2500)],
+ games:["Video games (game titles / accessories)",common,storeCommon],
+ consoles:["Video game consoles",common,tier(7.35,2500)],
+ videoOther:["Other video games & consoles categories",common,tier(9.35,2500)],
+ industrial:["Select heavy equipment / presses / food trucks",tier(3,15000,.5),tier(2.5,15000,.5)],
+ nft:["Eligible NFT categories",flat(5),flat(5)],
+ custom:["Custom rate",null,null]
+};
+const $=id=>document.getElementById(id);
+const round=n=>Math.round((n+Number.EPSILON)*100)/100;
+const currency=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"});
+const money=n=>Number.isFinite(n)?currency.format(n):"—";
+const pct=n=>Number.isFinite(n)?n.toFixed(2)+"%":"—";
+function getRule(c){
+ if(c.category==="custom")return flat(c.customRate);
+ return feeCategories[c.category][["none","starter"].includes(c.store)?1:2];
+}
+function feeRaw(base,rule){
+ if(rule.kind==="whole"){const seg=rule.segments.find(s=>base<=s[0]);return base*seg[1]/100}
+ let result=0,prev=0;
+ for(const [limit,rate] of rule.segments){
+   result+=Math.max(0,Math.min(base,limit)-prev)*rate/100;
+   if(base<=limit)break;
+   prev=limit;
+ }
+ return result;
+}
+function calculate(c,p=c.price,adRate=c.adRate,rounded=true){
+ const r=rounded?round:x=>x;
+ const revenue=r(p+c.shipping);
+ const taxAmount=r((p+(c.taxShipping?c.shipping:0))*c.tax/100);
+ const gross=r(revenue+taxAmount);
+ const feeBase=r(p+(c.feeShipping===null?c.shipping:c.feeShipping)+taxAmount);
+ const variable=r(feeRaw(feeBase,getRule(c))*(1-c.discount/100));
+ const orderFee=c.category==="custom"?c.customOrder:(c.category==="sneakers"&&feeBase>=150?0:gross<=10?.30:.40);
+ const ads=r(gross*adRate/100), extra=r(gross*c.extraRate/100);
+ const listing=r(c.insertion+c.storeCost);
+ const operating=r(c.cost+c.delivery+c.packaging+c.other);
+ const fees=r(variable+orderFee+ads+c.ppc+extra+listing);
+ const totalCosts=r(fees+operating);
+ const profit=r(revenue-totalCosts);
+ return {revenue,taxAmount,gross,feeBase,variable,orderFee,ads,extra,listing,operating,fees,totalCosts,profit,
+ margin:revenue>0?profit/revenue*100:NaN,roi:c.cost>0?profit/c.cost*100:NaN};
+}
+function targetDollars(c,result){return c.targetType==="margin"?result.revenue*c.target/100:c.target}
+function objective(c,p,kind,rounded=true){
+ const result=calculate(c,p,c.adRate,rounded);
+ return result.profit-(kind==="target"?targetDollars(c,result):0);
+}
+// Scan actual cents near fee discontinuities and analytic roots. A small
+// cushion covers tax/fee rounding differences; split intervals for all tiers.
+function solvePrice(c,kind){
+ const max=1000000,rule=getRule(c);
+ const slope=1+c.tax/100;
+ const feeIntercept=(c.feeShipping===null?c.shipping:c.feeShipping)+(c.taxShipping?c.shipping*c.tax/100:0);
+ const grossIntercept=c.shipping+(c.taxShipping?c.shipping*c.tax/100:0);
+ const bounds=[0,max,(10-grossIntercept)/slope];
+ for(const [limit] of rule.segments){if(Number.isFinite(limit))bounds.push((limit-feeIntercept)/slope)}
+ if(c.category==="sneakers")bounds.push((150-feeIntercept)/slope);
+ const points=[...new Set(bounds.filter(x=>x>=0&&x<=max).sort((a,b)=>a-b))];
+ const valid=p=>objective(c,p,kind)>=-1e-7;
+ const scan=(from,to)=>{
+  const a=Math.max(0,Math.ceil((from-1e-8)*100)),b=Math.min(max*100,Math.floor((to+1e-8)*100));
+  for(let k=a;k<=b;k++)if(valid(k/100))return k/100;
+  return null;
+ };
+ for(let i=0;i<points.length;i++){
+  const lo=points[i],hi=points[i+1]??lo;
+  const edge=scan(lo-.03,lo+.05);if(edge!==null)return edge;
+  if(hi-lo<=.08)continue;
+  const left=lo+.04,right=hi-.04;
+  const fleft=objective(c,left,kind,false),fright=objective(c,right,kind,false);
+  const gradient=(fright-fleft)/(right-left);
+  if(fleft>=-.05){
+   const found=scan(left,Math.min(right,left+Math.min(100, .10/Math.max(Math.abs(gradient),.001))));
+   if(found!==null)return found;
+  }
+  if(gradient>1e-9){
+   const root=left-fleft/gradient;
+   const pad=Math.min(100,.06/gradient+.05);
+   if(root<=right+pad&&root>=left-pad){
+    const found=scan(Math.max(left,root-pad),Math.min(right,root+pad));
+    if(found!==null)return found;
+   }
+  }
+  const last=scan(Math.max(lo,hi-.06),hi-.01);if(last!==null)return last;
+ }
+ return null;
+}
+function maxRate(c,result,kind){
+ if(result.gross<=0)return null;
+ const noAds=calculate(c,c.price,0);
+ const available=noAds.profit-(kind==="target"?targetDollars(c,noAds):0);
+ if(available<-.0000001)return null;
+ // Largest 0.01% step that respects the target with rounded monetary fees.
+ let lo=0,hi=10000;
+ while(lo<hi){const mid=Math.ceil((lo+hi)/2);const test=calculate(c,c.price,mid/100);
+  if(test.profit-(kind==="target"?targetDollars(c,test):0)>=-1e-7)lo=mid;else hi=mid-1}
+ return lo/100;
+}
+function ruleText(c){
+ if(c.category==="custom")return c.customRate+"% of fee base + "+money(c.customOrder)+" per order.";
+ const rule=getRule(c);
+ let s=rule.segments.map(([limit,rate],i)=>{
+  const prev=i?rule.segments[i-1][0]:0;
+  return rate+"% "+(rule.kind==="tier"?(limit===Infinity?(i?"above "+money(prev):"on total"):(i?"from "+money(prev)+" to "+money(limit):"up to "+money(limit))):(limit===Infinity?"above "+money(prev):i?"over "+money(prev)+" through "+money(limit):"up to "+money(limit)))+(rule.kind==="whole"?" (whole amount)":"");
+ }).join(" · ");
+ return s+(c.category==="sneakers"?"; no per-order fee at $150+ fee base.":"; per-order fee $0.30 up to $10, otherwise $0.40.");
+}
+const ids=["price","shipping","tax","feeShipping","cost","delivery","packaging","insertion","storeCost","other","adRate","ppc","extraRate","discount","customRate","customOrder","target"];
+function readConfig(){
+ const c={store:$("store").value,category:$("category").value,taxShipping:$("taxShipping").checked,targetType:$("targetType").value};
+ let invalid=false;
+ for(const id of ids){
+  const el=$(id); const skip=(id==="customRate"||id==="customOrder")&&c.category!=="custom";
+  const value=el.value===""?(id==="feeShipping"?null:0):Number(el.value);
+  const max=Number(el.max||1000000),min=Number(el.min||0);
+  const bad=!skip&&(el.validity.badInput||(value!==null&&(!Number.isFinite(value)||value<min||value>max))||(el.required&&el.value===""));
+  el.closest(".inputwrap")?.classList.toggle("invalid",bad);
+  if(bad)invalid=true;c[id]=value;
+ }
+ return invalid?null:c;
+}
+const outputs=["profit","margin","roi","fees","revenue","taxAmount","feeBase","variable","orderFee","ads","ppcOut","extra","listingOut","costOut","totalCosts","breakEven","targetPrice","maxAd","maxAdTarget"];
+const write=(id,v)=>$(id).textContent=v;
+function render(){
+ const custom=$("category").value==="custom"; $("customFields").hidden=!custom;
+ const isMargin=$("targetType").value==="margin"; $("target").max=isMargin?100:1000000;
+ write("targetLabel",isMargin?"Target profit margin":"Target profit");write("targetUnit",isMargin?"%":"$");
+ const c=readConfig();
+ const error=$("error");error.classList.toggle("visible",!c);
+ if(!c){write("error","Please enter valid non-negative values within the indicated range.");outputs.forEach(id=>write(id,"—"));for(const id of ["barCost","barFee","barProfit","barLoss"])$(id).style.width="0";return}
+ write("rateSummary",ruleText(c));
+ const result=calculate(c);
+ $("profit").classList.toggle("loss",result.profit<0);
+ write("profit",money(result.profit));write("margin",pct(result.margin));write("roi",pct(result.roi));write("fees",money(result.fees));
+ for(const key of ["revenue","taxAmount","feeBase","variable","orderFee","ads","extra","totalCosts"])write(key,money(result[key]));
+ write("ppcOut",money(c.ppc));write("listingOut",money(result.listing));write("costOut",money(result.operating));
+ const denom=Math.max(result.revenue,result.totalCosts,1);
+ const covered=result.totalCosts>result.revenue&&result.totalCosts>0?result.revenue/result.totalCosts:1;
+ $("barCost").style.width=100*result.operating*covered/denom+"%";
+ $("barFee").style.width=100*result.fees*covered/denom+"%";
+ $("barProfit").style.width=100*Math.max(0,result.profit)/denom+"%";
+ $("barLoss").style.width=100*Math.max(0,-result.profit)/denom+"%";
+ $("profitDot").style.background=result.profit<0?"#cf6374":"#279875";
+ write("profitLegend",result.profit<0?"Loss "+money(-result.profit):"Profit");
+ const b=solvePrice(c,"break"),t=solvePrice(c,"target"),m=maxRate(c,result,"break"),mt=maxRate(c,result,"target");
+ write("breakEven",b===null?"Not found":money(b));write("targetPrice",t===null?"Not found":money(t));
+ write("targetDescription",isMargin?"For "+pct(c.target)+" margin":"For "+money(c.target)+" profit");
+ write("maxAd",m===null?"Not feasible":pct(m));write("maxAdTarget",mt===null?"Not feasible":pct(mt));
+ const note=(b===null||t===null)?"No qualifying price found in the $0–$1,000,000 search range. ":"";
+ const adNote=(m!==null&&m>0&&m<2)||(mt!==null&&mt>0&&mt<2)?" eBay General campaigns typically require a minimum 2% rate.":"";
+ write("priceNote",note+"Prices and ad limits are estimates, based on costs entered and cent-rounded charges."+adNote);
+}
+function init(){
+ for(const [key,[label]] of Object.entries(feeCategories)){
+  const option=document.createElement("option");option.value=key;option.textContent=label;$("category").appendChild(option)
+ }
+ $("calculator").addEventListener("submit",e=>e.preventDefault());
+ $("calculator").addEventListener("input",render);
+ $("calculator").addEventListener("change",render);
+ $("reset").addEventListener("click",()=>{$("calculator").reset();$("category").value="general";write("feedback","");render()});
+ $("copy").addEventListener("click",async()=>{
+  const c=readConfig();if(!c){write("feedback","Correct the highlighted inputs first.");return}
+  const result=calculate(c);
+  const report=["Best Commerce · eBay US profit calculation",feeCategories[c.category][0]+" | "+$("store").selectedOptions[0].textContent,
+  "Item price: "+money(c.price),"Buyer-paid shipping: "+money(c.shipping),"Buyer sales tax: "+money(result.taxAmount),
+  "Seller revenue: "+money(result.revenue),"Selling fees: "+money(result.fees),"Operating costs: "+money(result.operating),
+  "Estimated profit: "+money(result.profit),"Profit margin: "+pct(result.margin),"ROI on COGS: "+pct(result.roi),
+  "Break-even item price: "+$("breakEven").textContent,"Price for target: "+$("targetPrice").textContent].join("\n");
+  try{await navigator.clipboard.writeText(report);write("feedback","Copied.")}
+  catch{const temp=document.createElement("textarea");temp.value=report;document.body.appendChild(temp);temp.select();let ok;try{ok=document.execCommand("copy")}catch{}temp.remove();write("feedback",ok?"Copied.":"Copy unavailable in this browser; use Print / PDF.")}
+ });
+ $("print").addEventListener("click",()=>window.print());
+ render();
+}
+if(typeof document!=="undefined")init();
+</script>
+</body>
+</html>
