@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Estimate Amazon US FBA and FBM profit, referral and fulfillment fees, storage, advertising and break-even prices with Best Commerce Tools.">
+<title>Amazon US FBA &amp; FBM Profit Calculator | Best Commerce</title>
+<style>
+:root{--navy:#0a2540;--navy2:#173b5b;--gold:#c7a45b;--bg:#f3f6f9;--white:#fff;--ink:#15283a;--muted:#637487;--border:#dae3eb;--green:#087b5b;--red:#ba3850;--shadow:0 6px 24px #0a254009}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:var(--navy2);text-underline-offset:3px}header{background:var(--navy);color:#fff}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 0}.brand{font-size:16px;font-weight:800;letter-spacing:1.8px;color:white;text-decoration:none}.brand span{color:var(--gold)}.headerlink{color:#dce8f4;font-size:13px;text-decoration:none}.wrap{max-width:1160px;width:calc(100% - 40px);margin:0 auto}main{padding:29px 0 35px}h1{font-size:clamp(27px,4.4vw,39px);line-height:1.13;letter-spacing:-1.3px;margin:0 0 8px;color:var(--navy)}h2{font-size:18px;letter-spacing:-.3px;margin:0 0 14px}h3{margin:0 0 9px;font-size:15px}p{margin:0}.sub{color:var(--muted)}.title-row{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:25px}.market{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:13px;font-weight:700;color:var(--navy);background:#e7eef5;border:1px solid #d8e2ed;padding:7px 12px;border-radius:7px}.market span{font-size:19px}.layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:22px;align-items:start}.card{background:#fff;border:1px solid var(--border);border-radius:15px;box-shadow:var(--shadow);padding:22px}.section{padding:19px 0;border-top:1px solid var(--border)}.section:first-of-type{border-top:0;padding-top:0}.section:last-child{padding-bottom:0}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 13px}.span2{grid-column:1/-1}label{display:block;font-size:13px;font-weight:650;color:#35495c;margin-bottom:5px}.inputwrap{display:flex;align-items:center;border:1px solid #c9d5e0;border-radius:8px;min-height:43px;background:#fff;overflow:hidden}.inputwrap:focus-within,select:focus{outline:2px solid #b0cbe1;outline-offset:1px;border-color:#507495}.inputwrap span{color:var(--muted);padding:0 11px;font-weight:600;font-size:14px}.inputwrap input{width:100%;min-width:0;border:0;outline:0;padding:10px 9px;font:inherit;font-variant-numeric:tabular-nums;background:transparent;color:var(--ink)}.inputwrap.invalid{border:2px solid var(--red)}select{width:100%;height:43px;border:1px solid #c9d5e0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;padding:8px 10px}.hint{font-size:12px;color:var(--muted);line-height:1.45;margin-top:5px}.rule{background:#eef4f9;border-radius:7px;padding:10px 12px;margin-top:10px;font-size:13px;color:var(--navy2)}.check{display:flex;align-items:center;gap:8px;font-weight:500;font-size:13px;margin-top:10px}.check input{accent-color:var(--navy);width:16px;height:16px}.btnrow{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:17px}button{font:inherit;font-weight:650;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #bfccd9;color:var(--navy);background:#fff}button:hover{background:#edf3f8}button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}button.primary:hover{background:var(--navy2)}button:focus-visible,a:focus-visible{outline:3px solid #bf9c55;outline-offset:2px}.results{position:sticky;top:18px;display:grid;gap:15px}.summary{background:var(--navy);color:white;padding:23px;border-radius:15px;box-shadow:var(--shadow)}.summary p{color:#c4d4e3;font-size:13px}.profit{font-size:clamp(37px,5vw,50px);line-height:1.15;letter-spacing:-1.4px;font-weight:800;font-variant-numeric:tabular-nums;margin:7px 0 16px;color:#b8ebd5}.profit.loss{color:#ffbcc9}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid #ffffff26;padding-top:14px}.metrics small{display:block;color:#bfccda;font-size:12px;margin-bottom:4px}.metrics strong{display:block;font-size:20px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.breakdown .line{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #eaf0f4;padding:9px 0;font-size:14px}.breakdown .line span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}.line.total{border-bottom:0;border-top:1px solid var(--border);font-weight:750;margin-top:6px;padding-top:12px}.line.tax{color:var(--muted);font-size:13px}.bar{height:12px;display:flex;overflow:hidden;border-radius:5px;background:#e3eaf0;margin:15px 0 10px}.bar div{width:0;transition:width .18s}.bar-cost{background:#9badbf}.bar-fee{background:#50779f}.bar-profit{background:#279875}.bar-loss{background:#cf6374}.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.targets{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{border:1px solid var(--border);padding:13px;border-radius:10px;background:#f9fbfd;min-width:0}.tile small{font-size:12px;color:var(--muted);display:block}.tile strong{font-size:23px;color:var(--navy);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.tile .mini{font-size:11px;color:var(--muted);margin-top:3px}.result-note{font-size:12px;color:var(--muted);margin-top:9px}.alert{display:none;background:#fff1e4;border:1px solid #eec7a1;color:#7a3d12;font-size:13px;padding:10px 12px;border-radius:8px;margin-top:10px}.alert.visible{display:block}details{margin-top:18px}summary{cursor:pointer;font-weight:650;color:var(--navy);font-size:14px}details p,details ul{font-size:13px;color:var(--muted);margin-top:10px}details ul{padding-left:19px}.fineprint{margin-top:18px;font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--border);padding:17px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}[hidden]{display:none!important}
+@media(max-width:840px){.layout{grid-template-columns:1fr}.results{position:static}.wrap{width:calc(100% - 28px)}.title-row{align-items:flex-start;flex-direction:column;gap:12px}.card,.summary{padding:18px}}@media(max-width:400px){.fields{grid-template-columns:1fr}.span2{grid-column:auto}.metrics strong{font-size:17px}.targets{grid-template-columns:1fr}.headerlink{font-size:11px}.brand{font-size:13px}}
+@media print{body{background:white}.wrap{width:100%;max-width:none}.layout{grid-template-columns:1fr 1fr;gap:12px}.results{position:static}.card,.summary{box-shadow:none;break-inside:avoid}.btnrow,.headerlink{display:none}.summary{background:#fff;color:#14283d;border:1px solid #cad7e0}.summary p,.metrics small{color:#52697c}.profit,.profit.loss{color:#14283d}header{background:white;color:#14283d}.brand{color:#14283d}.brand span{color:#927333}}
+.wide-hint{grid-column:1/-1}.result-note strong{color:var(--ink)}.section .hint a{font-size:inherit}</style>
+
+<style>[hidden]{display:none!important}.results{position:static}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:10px}.comparison .tile strong{font-size:24px}.comparison .tile small{font-size:13px}.comparison .winner{border-color:#84b8a2;background:#f1faf6}.error{color:#a4263b;font-weight:650;margin-top:10px}.status{padding:9px 12px;border-radius:8px;background:#eef4f9;font-size:13px;margin-top:10px}.details-table{width:100%;border-collapse:collapse;font-size:13px}.details-table td,.details-table th{text-align:right;padding:8px 4px;border-bottom:1px solid #eaf0f4;font-variant-numeric:tabular-nums}.details-table td:first-child,.details-table th:first-child{text-align:left}.details-table th{color:#637487}.details-table tr:last-child{font-weight:750;border-top:1px solid #ccd5dd}.details-table tr:last-child td{border:0}.jump{display:none}@media(max-width:760px){.jump{display:inline-block}.details-table{font-size:12px}.comparison{grid-template-columns:1fr 1fr}}@media print{.jump{display:none}}</style>
+</head>
+<body><header><div class="wrap"><a class="brand" href="https://bestcommerce.pro/">BEST <span>COMMERCE</span></a><a class="headerlink" href="https://bestcommerce.pro/#tools">All seller tools →</a></div></header>
+<main class="wrap"><div class="title-row"><div><h1>Amazon US Profit Calculator</h1><p class="sub">Compare FBA and FBM. Estimate fees, advertising, storage, profit and pricing in USD.</p></div><div class="market"><span>🇺🇸</span> United States · USD</div></div>
+<div class="layout"><form class="card" id="calculator" autocomplete="off">
+<div class="section" ><h2>Marketplace &amp; selling plan</h2><div class="fields"><div id="modeField" class="span2"><label for="mode">Fulfillment method</label><select id="mode"><option value="fba">FBA · Fulfilled by Amazon</option><option value="fbm">FBM · Fulfilled by merchant</option><option value="compare">Compare FBA vs. FBM</option></select></div><div class="span2"><label for="category">Amazon fee category</label><select id="category"></select><div id="categoryRule" class="rule"></div></div><div id="planField" class=""><label for="plan">Selling plan</label><select id="plan"><option value="pro">Professional · $39.99/month</option><option value="individual">Individual · $0.99/unit</option></select></div><div id="accountUnitsField"><label for="accountUnits">All account units per month</label><div class="inputwrap"><input id="accountUnits" type="number" min="0" max="1000000" step="1" value="500"><span>units</span></div><div class="hint">Allocates the Professional subscription across all sold units.</div></div><div id="customRateField"><label for="customRate">Custom referral rate</label><div class="inputwrap"><input id="customRate" type="number" min="0" max="100" step=".01" value="15"><span>%</span></div></div><div id="customMinField"><label for="customMin">Minimum referral fee</label><div class="inputwrap"><span>$</span><input id="customMin" type="number" min="0" max="1000000" step=".01" value="0.3"></div></div><div id="priceField"><label for="price">Item selling price</label><div class="inputwrap"><span>$</span><input id="price" type="number" min="0" max="1000000" step=".01" value="29.99"></div><div class="hint">After discounts, before sales tax.</div></div><div id="skuUnitsField"><label for="skuUnits">SKU sales per month</label><div class="inputwrap"><input id="skuUnits" type="number" min="0" max="1000000" step="1" value="100"><span>units</span></div><div class="hint">For monthly profit and storage allocation.</div></div></div></div><div class="section" ><h2>Product &amp; operating costs</h2><div class="fields"><div id="costField"><label for="cost">Product cost (COGS)</label><div class="inputwrap"><span>$</span><input id="cost" type="number" min="0" max="1000000" step=".01" value="8"></div></div><div id="overheadField"><label for="overhead">Other operating cost</label><div class="inputwrap"><span>$</span><input id="overhead" type="number" min="0" max="1000000" step=".01" value="0"></div></div><div id="returnsField"><label for="returns">Returns / damage reserve</label><div class="inputwrap"><span>$</span><input id="returns" type="number" min="0" max="1000000" step=".01" value="0.5"></div></div><div id="extraFeeField"><label for="extraFee">Other Amazon fees per sale</label><div class="inputwrap"><span>$</span><input id="extraFee" type="number" min="0" max="1000000" step=".01" value="0"></div><div class="hint">Enter applicable special fees, e.g. low-inventory, returns processing.</div></div></div></div><div class="section" id=fbaSection><h2>FBA fulfillment &amp; inbound</h2><div class="fields"><div id="feeModeField" class="span2"><label for="feeMode">FBA fee source</label><select id="feeMode"><option value="auto">Calculate standard-size fee</option><option value="manual">Enter Fee Preview amount</option></select></div><div id="periodField" class="span2"><label for="period">Fulfillment fee period</label><select id="period"><option value="peak">Oct 15, 2026 – Jan 14, 2027</option><option value="normal">Jan 15 – Oct 14, 2027</option></select></div><div id="feeTypeField" class=""><label for="feeType">FBA product type</label><select id="feeType"><option value="ordinary">Non-apparel</option><option value="apparel">Apparel</option><option value="hazmat">Dangerous goods (HAZMAT)</option></select></div><div id="fuelField"><label for="fuel">Fuel &amp; logistics surcharge</label><div class="inputwrap"><input id="fuel" type="number" min="0" max="100" step=".01" value="3.5"><span>%</span></div><div class="hint">Adjust if your fee schedule changes.</div></div><div id="weightField"><label for="weight">Packaged weight</label><div class="inputwrap"><input id="weight" type="number" min="0" max="100000" step="0.01" value="12"><span>oz</span></div></div><div id="lengthField"><label for="length">Packaged length</label><div class="inputwrap"><input id="length" type="number" min="0" max="10000" step=".01" value="10"><span>in</span></div></div><div id="widthField"><label for="width">Packaged width</label><div class="inputwrap"><input id="width" type="number" min="0" max="10000" step=".01" value="6"><span>in</span></div></div><div id="heightField"><label for="height">Packaged height</label><div class="inputwrap"><input id="height" type="number" min="0" max="10000" step=".01" value="2"><span>in</span></div></div><div id="manualFeeField"><label for="manualFee">Actual all-in FBA fee</label><div class="inputwrap"><span>$</span><input id="manualFee" type="number" min="0" max="1000000" step=".01" value=""></div><div class="hint">Include fuel surcharge if applicable. Use for bulky/oversize or exceptions.</div></div><div id="tierStatus" class="span2 status"></div><div id="inboundField"><label for="inbound">Inbound shipping per unit</label><div class="inputwrap"><span>$</span><input id="inbound" type="number" min="0" max="1000000" step=".01" value="0.6"></div></div><div id="placementField"><label for="placement">Inbound placement per unit</label><div class="inputwrap"><span>$</span><input id="placement" type="number" min="0" max="1000000" step=".01" value="0.35"></div></div><div id="prepField"><label for="prep">Prep &amp; labeling per unit</label><div class="inputwrap"><span>$</span><input id="prep" type="number" min="0" max="1000000" step=".01" value="0.25"></div></div><div id="fbaCreditField"><label for="fbaCredit">Seller-credited shipping / gift wrap</label><div class="inputwrap"><span>$</span><input id="fbaCredit" type="number" min="0" max="1000000" step=".01" value="0"></div></div></div></div><div class="section" id=storageSection><h2>FBA monthly storage</h2><div class="fields"><div id="storageField" class="span2"><label for="storage">Storage fee basis</label><select id="storage"><option value="jan">Jan 2027 · base storage only</option><option value="unified">Feb–Sep 2027 · age-based</option><option value="q4">Oct–Dec 2027 · age-based</option><option value="manual">Manual storage per sold unit</option></select></div><div id="storageTierField" class=""><label for="storageTier">Storage size tier</label><select id="storageTier"><option value="detect">Use measured size tier</option><option value="standard">Standard-size</option><option value="oversize">Bulky / oversize</option></select></div><div id="ageField" class=""><label for="age">Inventory age</label><select id="age"><option value="0">0–180 days</option><option value="1">181–270 days</option><option value="2">271–365 days</option><option value="3">366–455 days</option><option value="4">456+ days</option></select></div><div id="stockField"><label for="stock">Avg. daily inventory</label><div class="inputwrap"><input id="stock" type="number" min="0" max="1000000" step="1" value="150"><span>units</span></div><div class="hint">Average units in storage during the month.</div></div><div id="storageExtraField"><label for="storageExtra">Other storage fees per sale</label><div class="inputwrap"><span>$</span><input id="storageExtra" type="number" min="0" max="1000000" step=".01" value="0"></div><div class="hint">Add account-specific utilization / aged inventory fees not included.</div></div><div id="manualStorageField"><label for="manualStorage">All-in storage per sold unit</label><div class="inputwrap"><span>$</span><input id="manualStorage" type="number" min="0" max="1000000" step=".01" value="0"></div></div><div class="span2 status" id="storageStatus"></div></div></div><div class="section" id=fbmSection><h2>FBM fulfillment</h2><div class="fields"><div id="fbmCreditField"><label for="fbmCredit">Buyer-paid shipping / gift wrap</label><div class="inputwrap"><span>$</span><input id="fbmCredit" type="number" min="0" max="1000000" step=".01" value="0"></div></div><div id="outboundField"><label for="outbound">Outbound shipping cost</label><div class="inputwrap"><span>$</span><input id="outbound" type="number" min="0" max="1000000" step=".01" value="5.5"></div></div><div id="packingField"><label for="packing">Packing &amp; handling</label><div class="inputwrap"><span>$</span><input id="packing" type="number" min="0" max="1000000" step=".01" value="0.65"></div></div><div id="warehouseField"><label for="warehouse">Storage / warehouse cost</label><div class="inputwrap"><span>$</span><input id="warehouse" type="number" min="0" max="1000000" step=".01" value="0.15"></div></div></div></div><div class="section" ><h2>Advertising &amp; pricing target</h2><div class="fields"><div id="adModeField" class="span2"><label for="adMode">Advertising cost model</label><select id="adMode"><option value="tacos">TACoS (% of all item sales)</option><option value="acos">ACoS × ad-attributed sales share</option><option value="fixed">Fixed cost per sold unit</option></select></div><div id="adRateField"><label for="adRate">TACoS</label><div class="inputwrap"><input id="adRate" type="number" min="0" max="1000" step=".01" value="10"><span>%</span></div></div><div id="shareField"><label for="share">Ad-attributed revenue share</label><div class="inputwrap"><input id="share" type="number" min="0" max="100" step=".01" value="50"><span>%</span></div></div><div id="fixedAdField"><label for="fixedAd">Advertising cost per sale</label><div class="inputwrap"><span>$</span><input id="fixedAd" type="number" min="0" max="1000000" step=".01" value="3"></div></div><div id="targetTypeField" class=""><label for="targetType">Target</label><select id="targetType"><option value="margin">Profit margin (%)</option><option value="profit">Profit ($)</option></select></div><div id="targetField"><label for="target">Target profit margin</label><div class="inputwrap"><input id="target" type="number" min="0" max="1000000" step=".01" value="20"><span>%</span></div></div><div class="span2 error" id="error" role="alert"></div><div class="span2 btnrow"><button type="button" id="reset">Reset example</button><button type="button" id="copy" class="primary">Copy calculation</button><button type="button" id="print">Print / PDF</button><a class="jump" href="#results">View results ↓</a><span id="feedback" class="hint" role="status"></span></div></div></div></form><div class="results" id="results" aria-live="polite">
+<section class="summary"><p id="summaryTitle">Estimated net profit per FBA sale</p><div id="profit" class="profit">—</div><div class="metrics"><div><small>Profit margin</small><strong id="margin">—</strong></div><div><small>ROI on COGS</small><strong id="roi">—</strong></div><div><small>Monthly profit</small><strong id="monthly">—</strong></div></div></section>
+<section class="card" id="compareCard" hidden><h2>FBA vs. FBM</h2><div class="comparison"><div class="tile" id="fbaTile"><small>FBA profit / unit</small><strong id="fbaProfit">—</strong><div id="fbaMargin" class="hint"></div></div><div class="tile" id="fbmTile"><small>FBM profit / unit</small><strong id="fbmProfit">—</strong><div id="fbmMargin" class="hint"></div></div></div><p class="rule" id="winner">—</p></section>
+<section class="card breakdown"><h2>Cost breakdown</h2><table class="details-table"><thead id="breakHead"></thead><tbody id="breakBody"></tbody></table><div class="bar" aria-label="Revenue allocation"><div id="barCost" class="bar-cost"></div><div id="barFee" class="bar-fee"></div><div id="barProfit" class="bar-profit"></div><div id="barLoss" class="bar-loss"></div></div><div class="legend"><span><i class="dot" style="background:#9badbf"></i>Product / operating</span><span><i class="dot" style="background:#50779f"></i>Fees / fulfillment / ads</span><span><i class="dot" id="profitDot" style="background:#279875"></i><span id="profitLegend">Profit</span></span></div></section>
+<section class="card"><h2>Pricing &amp; advertising limits</h2><table class="details-table"><thead id="targetHead"></thead><tbody id="targetBody"></tbody></table><div class="hint" id="targetNote">Ad limits are equivalent TACoS (% of total item revenue), holding other inputs fixed. Pricing assumes costs unchanged; fees are recalculated for each price band.</div></section>
+<section class="card"><h2>Important assumptions</h2><p class="hint">Illustrative inputs, one sold unit per order. Estimates exclude sales tax collected by Amazon and income taxes. Referral fees use total seller-credited price, not marketplace-remitted tax. Standard-size FBA rates include a configurable 3.5% surcharge; use Fee Preview for bulky, oversize, special programs and account-specific fees. Storage is an estimate using one inventory-age band and average daily inventory, not a mixed-age inventory model. Manual storage should include all applicable fees. No prediction of 2027 holiday fulfillment fees.</p><details><summary>Official Amazon fee sources &amp; methodology</summary><p class="hint">Rates reviewed January 1, 2027. <a href="https://sell.amazon.com/pricing" target="_blank" rel="noopener">Amazon selling plans and referral fees</a> · <a href="https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW?itemid=211&amp;locale=en-us" target="_blank" rel="noopener">FBA fulfillment fees</a> · <a href="https://sellercentral.amazon.com/help/hub/reference/external/GZPT8XN3YNMRXFEZ?mons_sel_locale=en_US" target="_blank" rel="noopener">FBA size tiers</a> · <a href="https://sellercentral.amazon.com/help/hub/reference/external/GVZX6EAEL2KZ3SGA?locale=en-US" target="_blank" rel="noopener">2027 storage fees</a> · <a href="https://sellercentral.amazon.com/gp/help/external/GMUTB89XM7AATPR3" target="_blank" rel="noopener">Low-price FBA fees</a> · <a href="https://sell.amazon.com/fulfillment-by-amazon" target="_blank" rel="noopener">FBA overview</a>. Confirm fees in Seller Central before changing prices.</p></details></section>
+<section class="card"><h2>Need help with Amazon?</h2><p class="sub">Best Commerce provides Amazon account management, PPC, listing optimization and marketplace growth support.</p><div class="btnrow"><a href="https://bestcommerce.pro/">Explore services →</a></div></section>
+</div></div><footer class="hint" style="padding-top:22px">© 2027 Best Commerce · Independent seller tool. Not affiliated with Amazon.</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const money=x=>x==null||!Number.isFinite(x)?'—':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(x);
+const percent=x=>x==null||!Number.isFinite(x)?'—':x.toFixed(1)+'%';
+const round=x=>Math.round((x+1e-10)*100)/100;
+const rules={
+'3d':['3D printers',.30,[[200,12],[Infinity,5]]],
+'device':['Amazon Device Accessories',.30,45],
+'compact':['Compact Appliances',.30,[[300,15],[Infinity,8]]],
+'appliance':['Full-size Appliances',.30,8],
+'auto':['Automotive & Powersports',.30,12],
+'power':['Base Equipment Power Tools',.30,12],
+'baby':['Baby Products',.30,{whole:[[10,8],[Infinity,15]]}],
+'bags':['Backpacks, Handbags & Luggage',.30,15],
+'beauty':['Beauty, Health & Personal Care',.30,{whole:[[10,8],[Infinity,15]]}],
+'business':['Business, Industrial & Scientific',.30,12],
+'clothing':['Clothing & Accessories',.30,{whole:[[15,5],[20,10],[Infinity,17]]}],
+'computer':['Computers',.30,8],
+'electronics':['Consumer Electronics',.30,8],
+'accessories':['Electronics Accessories',.30,[[100,15],[Infinity,8]]],
+'eyewear':['Eyewear',.30,15],
+'art':['Fine Art',0,[[100,20],[1000,15],[5000,10],[Infinity,5]]],
+'footwear':['Footwear',.30,15],
+'furniture':['Furniture',.30,[[200,15],[Infinity,10]]],
+'gift':['Gift Cards',0,20],
+'grocery':['Grocery & Gourmet Food',0,{whole:[[15,8],[Infinity,15]]}],
+'home':['Home & Kitchen',.30,15],
+'jewelry':['Jewelry',.30,[[250,20],[Infinity,5]]],
+'garden':['Lawn & Garden',.30,15],
+'mower':['Lawn Mowers & Snow Throwers',.30,{whole:[[500,15],[Infinity,8]]}],
+'mattress':['Mattresses',.30,15],
+'media':['Media (Books, DVD, Music, Software, Video)',0,15],
+'services':['Merchant Fulfilled Services',.30,20],
+'music':['Musical Instruments & AV',.30,15],
+'office':['Office Products',.30,15],
+'pet':['Pet Supplies',.30,15],
+'vet':['Veterinary Diets',.30,22],
+'sports':['Sports & Outdoors',.30,15],
+'tires':['Tires',.30,10],
+'tools':['Tools & Home Improvement',.30,15],
+'toys':['Toys & Games',.30,15],
+'games':['Video Games & Gaming Accessories',0,15],
+'console':['Video Game Consoles',0,8],
+'watches':['Watches',.30,[[1500,16],[Infinity,3]]],
+'other':['Everything Else',.30,15],
+'custom':['Custom referral fee',.30,15]
+};
+const fees={
+peak:{
+ordinary:{small:[[2.62,3.51,3.77],[2.68,3.61,3.87],[2.76,3.65,3.91],[2.86,3.74,4],[2.98,3.89,4.15],[3.03,3.99,4.25],[3.14,4.13,4.39],[3.17,4.18,4.44]],large:[[3.15,3.97,4.23],[3.39,4.21,4.47],[3.66,4.48,4.74],[4.07,4.89,5.15],[4.52,5.34,5.60],[4.91,5.73,5.99],[5.07,5.89,6.15],[5.33,6.15,6.41],[5.47,6.29,6.55],[5.67,6.49,6.75],[5.84,6.66,6.92],[6.26,7.08,7.34],[6.69,7.51,7.77]]},
+apparel:{small:[[2.85,3.74,4],[2.87,3.77,4.03],[2.93,3.84,4.10],[3.06,3.94,4.20],[3.27,4.18,4.44],[3.37,4.36,4.62],[3.49,4.49,4.75],[3.59,4.54,4.80]],large:[[3.79,4.61,4.87],[4,4.82,5.08],[4.23,5.05,5.31],[4.69,5.51,5.77],[5.42,6.24,6.50],[5.59,6.41,6.67],[5.71,6.53,6.79],[5.82,6.64,6.90],[6.22,7.04,7.30],[6.34,7.16,7.42],[6.41,7.23,7.49],[6.54,7.36,7.62],[6.82,7.64,7.90]]},
+hazmat:{small:[[3.74,4.63,4.89],[3.80,4.73,4.99],[3.88,4.77,5.03],[3.98,4.86,5.12],[4.10,5.01,5.27],[4.14,5.10,5.36],[4.25,5.24,5.50],[4.32,5.33,5.59]],large:[[4.32,5.14,5.40],[4.56,5.38,5.64],[4.82,5.64,5.90],[5.04,5.86,6.12],[5.51,6.33,6.59],[5.91,6.73,6.99],[6.08,6.90,7.16],[6.24,7.06,7.32],[6.33,7.15,7.41],[6.53,7.35,7.61],[6.70,7.52,7.78],[7.12,7.94,8.20],[7.51,8.33,8.59]]}},
+normal:{
+ordinary:{small:[[2.64,3.75,4.31],[2.72,3.78,4.34],[2.80,3.92,4.47],[2.83,3.97,4.53],[2.87,4.06,4.62],[2.92,4.16,4.73],[2.96,4.30,4.85],[2.99,4.32,4.88]],large:[[2.91,3.79,4.35],[3.13,4.01,4.57],[3.38,4.26,4.83],[3.78,4.67,5.23],[4.22,5.19,5.75],[4.60,5.57,6.14],[4.75,5.72,6.29],[5.00,5.98,6.54],[5.10,6.08,6.64],[5.28,6.26,6.83],[5.44,6.42,6.99],[5.85,6.85,7.41],[6.15,7.16,7.73]]},
+apparel:{small:[[2.83,3.92,4.54],[2.85,3.95,4.57],[2.90,4.01,4.62],[3.03,4.11,4.72],[3.17,4.25,4.74],[3.27,4.43,4.92],[3.38,4.55,5.03],[3.48,4.60,5.08]],large:[[3.53,4.36,4.93],[3.74,4.57,5.13],[3.96,4.79,5.35],[4.42,5.25,5.81],[5.13,5.96,6.52],[5.30,6.13,6.69],[5.40,6.23,6.80],[5.51,6.34,6.91],[5.87,6.70,7.26],[5.99,6.82,7.38],[6.04,6.87,7.44],[6.17,7.00,7.57],[6.24,7.07,7.64]]},
+hazmat:{small:[[3.57,4.59,5.15],[3.62,4.61,5.17],[3.69,4.75,5.32],[3.71,4.80,5.37],[3.74,4.88,5.45],[3.75,4.97,5.54],[3.79,5.01,5.57],[3.83,5.04,5.60]],large:[[3.73,4.62,5.18],[3.94,4.83,5.40],[4.17,5.06,5.63],[4.37,5.27,5.83],[4.82,5.79,6.36],[5.20,6.18,6.74],[5.35,6.33,6.90],[5.49,6.47,7.04],[5.56,6.55,7.11],[5.74,6.73,7.29],[5.90,6.89,7.45],[6.31,7.32,7.88],[6.61,7.63,8.20]]}}
+};
+const lowExcluded=['auto','compact','computer','music','media'];
+function referralConfig(c){return c.category==='custom'?['Custom',c.customMin,c.customRate]:rules[c.category]}
+function referral(c,revenue,rounded=true){
+ const [,min,rule]=referralConfig(c); let value=0;
+ if(typeof rule==='number')value=revenue*rule/100;
+ else if(rule.whole)value=revenue*rule.whole.find(([limit])=>revenue<=limit)[1]/100;
+ else{let previous=0;for(const [limit,rate] of rule){let portion=Math.max(0,Math.min(revenue,limit)-previous);value+=portion*rate/100;previous=limit;}if(c.category==='art')value+=Math.max(0,1-Math.min(revenue,100)*.20);}
+ value=Math.max(min,value);return rounded?round(value):value;
+}
+function sizeInfo(c){
+ let dims=[c.length,c.width,c.height].sort((a,b)=>b-a),vol=dims.reduce((a,b)=>a*b,1),dimOz=vol/139*16;
+ if(!dims.every(x=>x>0)||!(c.weight>0))return {tier:null,vol,dimOz,ship:0};
+ if(dims[0]<=15&&dims[1]<=12&&dims[2]<=.75&&c.weight<=16)return {tier:'small',vol,dimOz,ship:c.weight};
+ let ship=Math.max(c.weight,dimOz);
+ if(dims[0]<=18&&dims[1]<=14&&dims[2]<=8&&ship<=320)return {tier:'large',vol,dimOz,ship};
+ return {tier:'oversize',vol,dimOz,ship};
+}
+function fulfillment(c,p,rounded=true){
+ if(c.feeMode==='manual')return c.manualFee;
+ const {tier,ship}=sizeInfo(c);if(tier!=='small'&&tier!=='large')return null;
+ let band=p<10&&!(c.period==='normal'&&lowExcluded.includes(c.category))?0:p<=50?1:2;
+ let step=tier==='small'?2:4, pos=Math.max(0,Math.ceil(ship/step-1e-10)-1);
+ let table=fees[c.period][c.feeType][tier],base=table[Math.min(pos,table.length-1)][band];
+ if(tier==='large'&&ship>48){let increment=c.feeType==='apparel'?8:4;base+=Math.ceil((ship-48)/increment-1e-10)*(c.feeType==='apparel'?.16:.08);}
+ return rounded?round(base*(1+c.fuel/100)):base*(1+c.fuel/100);
+}
+function storageCost(c,rounded=true){
+ if(c.storage==='manual')return c.manualStorage;
+ const info=sizeInfo(c), size=c.storageTier==='detect'?(info.tier==='oversize'?'oversize':'standard'):c.storageTier;
+ const standard=size==='standard',volume=info.vol/1728,haz=c.feeType==='hazmat';
+ let base=standard?.78:.56,mo=base*volume;
+ if(c.storage!=='jan'){
+    const age=+c.age;
+    if(age===1)mo+=volume*(['clothing','footwear','bags','jewelry','watches'].includes(c.category)?1:2);
+    if(age===2)mo+=volume*5.90;
+    if(age===3)mo+=Math.max(volume*6.90,.30);
+    if(age===4)mo+=Math.max(volume*7.90,.35);
+    if(c.storage==='q4')mo+=volume*(standard?1.62:.84);
+ }
+ if(haz)mo+=volume*(c.storage==='q4'?(standard?1.23:1.03):(standard?.21:.22));
+ let alloc=c.skuUnits>0?mo*c.stock/c.skuUnits+c.storageExtra:null;
+ return alloc===null?null:rounded?round(alloc):alloc;
+}
+function adCost(c,p,rounded=true){let v=c.adMode==='fixed'?c.fixedAd:p*c.adRate/100*(c.adMode==='acos'?c.share/100:1);return rounded?round(v):v}
+function calc(c,p,method,rounded=true){
+ const fba=method==='fba', r=rounded?round:x=>x,rev=r(p+(fba?c.fbaCredit:c.fbmCredit));
+ const ref=referral(c,rev,rounded),closing=c.category==='media'?1.8:0,plan=r(c.plan==='individual'?.99:39.99/c.accountUnits);
+ const fulfill=fba?fulfillment(c,p,rounded):c.outbound,storage=fba?storageCost(c,rounded):c.warehouse;
+ if(fulfill===null||storage===null)return null;
+ const ad=adCost(c,p,rounded), inbound=fba?c.inbound:0,placement=fba?c.placement:0,prep=fba?c.prep:c.packing;
+ const op=r(c.cost+c.overhead+c.returns),fee=r(ref+closing+plan+c.extraFee+fulfill+storage+ad+inbound+placement+prep),total=r(op+fee),profit=r(rev-total);
+ return {rev,ref,closing,plan,extra:c.extraFee,fulfill,storage,ad,inbound,placement,prep,cogs:c.cost,overhead:c.overhead,returns:c.returns,op,fee,total,profit,margin:rev>0?profit/rev*100:null,roi:c.cost>0?profit/c.cost*100:null};
+}
+function objective(c,p,m,target,kind,rounded=true){
+ const x=calc(c,p,m,rounded);return !x?-Infinity:x.profit-(kind==='margin'?x.rev*target/100:target);
+}
+// Piecewise pricing: split at fee thresholds (including minimum referral), solve each
+// continuous interval, then check cent-level candidates around the crossing.
+function solve(c,m,target,kind){
+ const credit=m==='fba'?c.fbaCredit:c.fbmCredit,[,minimum,rule]=referralConfig(c),max=1000000;
+ let cuts=[0,max,10,50], rates=typeof rule==='number'?[rule]:rule.whole?rule.whole.map(x=>x[1]):rule.map(x=>x[1]);
+ let breaks=typeof rule==='number'?[]:(rule.whole||rule).map(x=>x[0]);
+ for(const b of breaks)if(Number.isFinite(b))cuts.push(b-credit);
+ for(const rate of rates)if(rate>0)cuts.push(minimum/(rate/100)-credit);
+ if(c.category==='art')cuts.push(5-credit);
+ let edges=[...new Set(cuts.filter(x=>x>=0&&x<=max).flatMap(x=>[Math.max(0,Math.floor(x*100)-1),Math.floor(x*100),Math.min(max*100,Math.ceil(x*100)+1)]))].sort((a,b)=>a-b);
+ const good=k=>objective(c,k/100,m,target,kind,true)>=-1e-8;
+ for(let i=0;i<edges.length;i++){
+ let a=edges[i],b=i+1<edges.length?edges[i+1]-1:a;if(good(a))return a/100;if(b<=a)continue;
+ let v1=objective(c,a/100,m,target,kind,false),v2=objective(c,b/100,m,target,kind,false);
+ if(!Number.isFinite(v1)||!Number.isFinite(v2)||v2<v1||v2<-.04)continue;
+ let slope=(v2-v1)/(b-a);
+ if(slope>0){let center=a-v1/slope, pad=Math.min(5000,Math.ceil(.04/slope)+3),lo=Math.max(a+1,Math.floor(center)-pad),hi=Math.min(b,Math.ceil(center)+pad);for(let k=lo;k<=hi;k++)if(good(k))return k/100;}
+ if(good(b)){let lo=a,hi=b;while(hi-lo>1){let mid=Math.floor((lo+hi)/2);if(good(mid))hi=mid;else lo=mid;}return hi/100;}
+ }
+ return null;
+}
+function adLimit(c,x,target,kind){
+ if(c.price<=0)return null;let budget=x.profit+x.ad-(kind==='margin'?x.rev*target/100:target);return budget<0?null:budget/c.price*100;
+}
+if(typeof document!=='undefined'){
+ const form=$('calculator'),inputs=[...form.querySelectorAll('input,select')];
+ Object.entries(rules).forEach(([key,[label]])=> $('category').add(new Option(label,key)));
+ $('category').value='home';
+ const now=new Date(); if(now>=new Date('2027-01-15T00:00:00'))$('period').value='normal';if(now>=new Date('2027-02-01T00:00:00'))$('storage').value=now>=new Date('2027-10-01T00:00:00')?'q4':'unified';
+ const defaults=Object.fromEntries(inputs.map(el=>[el.id,el.value]));
+ function visible(id,on){$(id).hidden=!on}
+ function show(){
+ const fba=$('mode').value!=='fbm',fbm=$('mode').value!=='fba',auto=$('feeMode').value==='auto',store=$('storage').value!=='manual';
+ visible('fbaSection',fba);visible('storageSection',fba);visible('fbmSection',fbm);visible('compareCard',fba&&fbm);
+ visible('customRateField',$('category').value==='custom');visible('customMinField',$('category').value==='custom');
+ visible('accountUnitsField',$('plan').value==='pro');
+ ['period','fuel'].forEach(id=>visible(id+'Field',auto));visible('manualFeeField',!auto);
+ ['weight','length','width','height'].forEach(id=>visible(id+'Field',auto||store));
+ ['storageTier','stock','storageExtra'].forEach(id=>visible(id+'Field',store));visible('ageField',store&&$('storage').value!=='jan');visible('manualStorageField',!store);
+ visible('adRateField',$('adMode').value!=='fixed');visible('shareField',$('adMode').value==='acos');visible('fixedAdField',$('adMode').value==='fixed');
+ $('adRateField').querySelector('label').textContent=$('adMode').value==='acos'?'ACoS':'TACoS';
+ $('targetField').querySelector('label').textContent=$('targetType').value==='profit'?'Target profit per sale':'Target profit margin';
+ $('targetField').querySelector('.inputwrap span').textContent=$('targetType').value==='profit'?'$':'%';
+ }
+ function read(){
+ let c={};for(const el of inputs){c[el.id]=el.type==='number'?(el.value===''?null:Number(el.value)):el.value;el.closest('.inputwrap')?.classList.remove('invalid');if(el.type==='number'&&!el.closest('[hidden]')&&(c[el.id]===null||!Number.isFinite(c[el.id])||c[el.id]<0||c[el.id]>Number(el.max)||el.validity.stepMismatch)){el.closest('.inputwrap')?.classList.add('invalid');throw Error('Check '+el.closest('div[id$="Field"]').querySelector('label').textContent+'.');}}
+ if(c.plan==='pro'&&!c.accountUnits)throw Error('Enter positive total account sales.');
+ if(c.price<=0)throw Error('Enter a positive item price.');
+ if(c.targetType==='margin'&&c.target>=100)throw Error('Target margin must be below 100%.');
+ if(c.mode!=='fbm'){
+  if(c.category==='services')throw Error('Merchant Fulfilled Services is an FBM category.');
+  if(c.feeMode==='auto'&&(!c.weight||!c.length||!c.width||!c.height))throw Error('Enter positive packaged dimensions and weight.');
+  if(c.feeMode==='auto'&&sizeInfo(c).tier==='oversize')throw Error('Outside standard-size: select manual Fee Preview amount.');
+  if(c.storage!=='manual'&&(!c.skuUnits||!c.length||!c.width||!c.height||(c.storageTier==='detect'&&!c.weight)))throw Error('Storage needs positive dimensions, monthly SKU sales and weight for automatic tier.');
+ }
+ return c;
+ }
+ const lineKeys=[['rev','Seller revenue'],['ref','Referral fee'],['closing','Media closing fee'],['plan','Selling plan allocation'],['fulfill','Fulfillment / outbound shipping'],['inbound','Inbound shipping'],['placement','Inbound placement'],['prep','Prep / packing'],['storage','Storage allocation'],['ad','Advertising'],['extra','Other Amazon fees'],['cogs','Product COGS'],['overhead','Operating cost'],['returns','Returns reserve'],['total','Total costs'],['profit','Net profit']];
+ let last=null;
+ const head=methods=>'<tr><th>Per sold unit</th>'+methods.map(m=>'<th>'+m.toUpperCase()+'</th>').join('')+'</tr>';
+ function render(){
+ show();let c,methods=$('mode').value==='compare'?['fba','fbm']:[$('mode').value];
+ $('summaryTitle').textContent='Estimated net profit per '+methods[0].toUpperCase()+' sale';
+ try{
+ c=read();$('error').textContent='';
+ let rule=referralConfig(c),r=rule[2];const desc=typeof r==='number'?r+'% of total sales price':r.whole?r.whole.map(([t,p])=>p+'% '+(Number.isFinite(t)?'up to '+money(t):'above previous threshold')).join(' · '):r.map(([t,p])=>p+'% '+(Number.isFinite(t)?'on portion up to '+money(t):'on remaining portion')).join(' · ');
+ $('categoryRule').textContent=desc+(rule[1]?' · min '+money(rule[1]):' · no general minimum')+(c.category==='media'?' · +$1.80 closing fee':c.category==='art'?' · $1 minimum on first portion':'');
+ if(c.mode!=='fbm'){
+ let sz=sizeInfo(c);$('tierStatus').textContent=c.feeMode==='manual'?'Manual all-in fulfillment fee: '+money(c.manualFee): (sz.tier==='small'?'Small standard-size':'Large standard-size')+' · shipping weight '+sz.ship.toFixed(2)+' oz · fee '+money(fulfillment(c,c.price))+' including surcharge';
+ $('storageStatus').textContent='Estimated storage per sold unit: '+money(storageCost(c))+(c.storage==='manual'?' (manual)':' · '+(sz.vol/1728).toFixed(4)+' ft³ per stored unit');
+ }
+ const results=methods.map(m=>calc(c,c.price,m));if(results.some(x=>!x))throw Error('Check fulfillment and storage inputs.');
+ const x=results[0];$('profit').textContent=money(x.profit);$('profit').classList.toggle('loss',x.profit<0);$('margin').textContent=percent(x.margin);$('roi').textContent=percent(x.roi);$('monthly').textContent=money(x.profit*c.skuUnits);
+ if(methods.length===2){let y=results[1],d=round(x.profit-y.profit);$('fbaProfit').textContent=money(x.profit);$('fbmProfit').textContent=money(y.profit);$('fbaMargin').textContent=percent(x.margin)+' margin · '+money(x.profit*c.skuUnits)+'/mo';$('fbmMargin').textContent=percent(y.margin)+' margin · '+money(y.profit*c.skuUnits)+'/mo';$('fbaTile').classList.toggle('winner',d>0);$('fbmTile').classList.toggle('winner',d<0);$('winner').textContent=d===0?'Same estimated profit per unit.':(d>0?'FBA':'FBM')+' earns '+money(Math.abs(d))+' more per unit ('+money(Math.abs(d)*c.skuUnits)+'/month).';}
+ $('breakHead').innerHTML=head(methods);$('breakBody').innerHTML=lineKeys.filter(([k])=>!['closing','placement','inbound','extra'].includes(k)||results.some(x=>x[k]>0)).map(([k,label])=>'<tr><td>'+label+'</td>'+results.map(x=>'<td>'+money(x[k])+'</td>').join('')+'</tr>').join('');
+ const targets=methods.map((m,i)=>[solve(c,m,0,'profit'),solve(c,m,c.target,c.targetType),adLimit(c,results[i],0,'profit'),adLimit(c,results[i],c.target,c.targetType)]);
+ $('targetHead').innerHTML=head(methods);$('targetBody').innerHTML=['Break-even item price','Item price for target','Max TACoS at break-even','Max TACoS at target'].map((label,i)=>'<tr><td>'+label+'</td>'+targets.map(t=>'<td>'+(i<2?money(t[i]):percent(t[i]))+'</td>').join('')+'</tr>').join('');
+ let den=Math.max(x.total,x.rev,1),parts=[x.op,x.fee,Math.max(0,x.profit),0];['barCost','barFee','barProfit','barLoss'].forEach((id,i)=>$(id).style.width=(parts[i]/den*100)+'%');$('profitDot').style.background='#279875';$('profitLegend').textContent=x.profit<0?'Costs exceed revenue':'Profit';
+ last={c,methods,results,targets};
+ }catch(e){last=null;$('error').textContent=e.message;$('tierStatus').textContent=e.message;$('storageStatus').textContent='—';for(const id of ['profit','margin','roi','monthly','fbaProfit','fbmProfit','fbaMargin','fbmMargin','winner'])$(id).textContent='—';for(const id of ['breakBody','targetBody','breakHead','targetHead'])$(id).innerHTML='';for(const id of ['barCost','barFee','barProfit','barLoss'])$(id).style.width='0%';}
+ }
+ form.addEventListener('input',render);form.addEventListener('change',e=>{if(e.target.id==='category'&&$('category').value==='clothing')$('feeType').value='apparel';render()});form.addEventListener('submit',e=>e.preventDefault());
+ $('reset').onclick=()=>{for(const el of inputs)el.value=defaults[el.id];$('feedback').textContent='';render()};
+ $('copy').onclick=async()=>{if(!last)return;let {c,methods,results,targets}=last;let str='Amazon US Profit Calculator | Best Commerce\nItem price: '+money(c.price)+' | '+rules[c.category][0]+'\n'+methods.map((m,i)=>m.toUpperCase()+': profit '+money(results[i].profit)+', margin '+percent(results[i].margin)+', monthly '+money(results[i].profit*c.skuUnits)+', break-even '+money(targets[i][0])+', target price '+money(targets[i][1])).join('\n')+'\nhttps://drserghei.github.io/bestcommerce-tools/amazon-us-calculator.html';try{await navigator.clipboard.writeText(str);$('feedback').textContent='Copied.'}catch{let ta=document.createElement('textarea');ta.value=str;document.body.append(ta);ta.select();let ok=document.execCommand('copy');ta.remove();$('feedback').textContent=ok?'Copied.':'Copy unavailable.'}};
+ $('print').onclick=()=>window.print();render();
+}
+
+</script></body></html>
